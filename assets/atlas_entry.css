@@ -2095,3 +2095,19 @@ html body:not(#_) .mx-side .herd-tiles>*{width:auto!important;max-width:none!imp
 #municipal-overview .component-guide{margin-top:32px}
 @media(max-width:860px){.mx-grid{grid-template-columns:1fr}.mx-panel{padding:22px 18px}.mx-body{grid-template-columns:1fr}.mx-side{position:static}#municipal-overview .mx-facts{grid-template-columns:1fr}#municipal-overview .mx-facts .fact-tile{border-left:0!important;border-top:1px solid var(--line)!important;padding-left:0!important}}
 @media print{.mx-more{display:block}.mx-more>summary{display:none}.mx-panel{grid-column:1/-1;break-inside:avoid}}
+
+/* Tab redesign, Cadeia full rebuild, 30 November 2026 */
+html body:not(#_) .cx-facts{margin:0 0 24px!important;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:0!important;background:transparent!important}
+html body:not(#_) .cx-facts *{box-shadow:none!important}
+html body:not(#_) .cx-facts *{background:transparent!important}
+.cx-stage{display:grid;grid-template-columns:260px minmax(0,1fr);margin:32px 0 0 calc(50% - min(700px,50vw - 16px));width:min(1400px,100vw - 32px);border-top:1px solid var(--ink);border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+.cx-col{border-right:1px solid var(--line);display:flex;flex-direction:column}
+html body:not(#_) .cx-col .cq-nav{display:flex;flex-direction:column;margin:0;border:0;background:transparent}
+html body:not(#_) .cx-col .cq-nav button{min-height:0;padding:16px 18px;border:0!important;border-top:1px solid var(--line)!important;font-size:15px!important;line-height:1.35;gap:12px}
+html body:not(#_) .cx-col .cq-nav button:first-child{border-top:0!important}
+html body:not(#_) .cx-col .cq-nav button .ill-n{width:auto;height:auto;background:transparent;color:var(--muted);font-size:24px!important;font-weight:300;line-height:1;flex:0 0 22px}
+html body:not(#_) .cx-col .cq-nav button[aria-selected=true]{background:#003a34;color:#fff}
+html body:not(#_) .cx-col .cq-nav button[aria-selected=true] .ill-n{background:transparent;color:#7fd1a6}
+html body:not(#_) .cx-col .cq-hint{margin:0!important;padding:16px 18px;border:0;border-top:1px solid var(--line);background:#f6f8f6;font-size:13px!important;line-height:1.6}
+html body:not(#_) .cx-stage .cm-grid{margin:0!important;min-height:640px;border:0!important}
+@media(max-width:900px){.cx-stage{grid-template-columns:1fr}.cx-col{border-right:0;border-bottom:1px solid var(--line)}html body:not(#_) .cx-col .cq-nav{flex-direction:row;overflow-x:auto}html body:not(#_) .cx-col .cq-nav button{flex:0 0 220px;border-top:0!important;border-left:1px solid var(--line)!important}html body:not(#_) .cx-stage .cm-grid{min-height:0}}
