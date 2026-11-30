@@ -2007,3 +2007,16 @@ html[lang=en] #municipal-overview .chapter-kicker::before{content:"Step " counte
 #municipal-overview .profile-overview{margin-top:0;padding-top:16px}
 #municipal-overview .component-guide{margin-top:24px}
 @media(max-width:900px){#municipal-overview .chapter-head{grid-template-columns:1fr!important}#municipal-overview .chapter-result{position:static}}
+
+/* Tab redesign, Cadeia second pass, 30 November 2026 */
+.cq-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:16px 0 0;border:1px solid var(--line);background:var(--paper)}
+.cq-nav button{display:flex;align-items:flex-start;gap:8px;min-height:64px;padding:10px 12px;border:0!important;border-left:1px solid var(--line)!important;background:transparent;color:var(--ink);text-align:left;font-size:14px!important;line-height:1.3}
+.cq-nav button:first-child{border-left:0!important}
+.cq-nav button .ill-n{display:inline-grid;place-items:center;width:22px;height:22px;background:#dfe5e2;color:var(--ink);font-size:12px;flex:0 0 22px}
+.cq-nav button[aria-selected=true]{background:#003a34;color:#fff}
+.cq-nav button[aria-selected=true] .ill-n{background:#00843e;color:#fff}
+.cq-nav button:hover:not([aria-selected=true]){background:#f3f7f4}
+.cq-hint{margin:0 0 12px!important;padding:10px 14px;border:1px solid var(--line);border-top:0;background:#f6f8f6;font-size:14px!important;line-height:1.5;color:var(--ink);max-width:none!important}
+.cq-ready .cm-seg{display:none!important}
+.cq-lab{display:block;flex:1 0 100%;width:100%;text-align:center;font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:10px!important;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+@media(max-width:800px){.cq-nav{display:flex;overflow-x:auto;scrollbar-width:none}.cq-nav button{flex:0 0 220px}}
