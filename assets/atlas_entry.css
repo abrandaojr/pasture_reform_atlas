@@ -2824,3 +2824,12 @@ html body:not(#_) .ov-steps li>*{overflow:hidden}
 /* About without repetition, 30 November 2026: the overview figure replaces the facts strip and the data-to-results section */
 html:not(#_a):not(#_b):not(#_c):not(#_d) body[data-page=sobre]:not(#_) .sx-facts{display:none!important}
 html:not(#_a):not(#_b):not(#_c):not(#_d) body[data-page=sobre]:not(#_) .sx-hero{padding-bottom:24px!important}
+
+/* About, one idea per section, 30 November 2026 */
+.sx-fold{margin-top:8px;border-top:1px solid var(--line)}
+html body:not(#_) .sx-fold>summary{padding:12px 0;font-size:14px!important;font-weight:600;color:#00843e;cursor:pointer;list-style:none}
+.sx-fold>summary::after{content:" +"}.sx-fold[open]>summary::after{content:" −"}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body[data-page=sobre]:not(#_) .sx-sec{padding:32px 0!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body[data-page=sobre]:not(#_) .sx-fold .sx-diagram{display:block!important}
+@media(max-width:700px){html:not(#_a):not(#_b):not(#_c):not(#_d) body[data-page=sobre]:not(#_) .sx-fold .sx-diagram{display:none!important}}
+@media(max-width:900px){html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) .ov-col{display:grid!important;grid-template-columns:96px 1fr;column-gap:12px;align-items:start}html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) .ov-col>:not(.ov-art):not(.ov-ic){grid-column:2}html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) .ov-col>.ov-art{grid-column:1;grid-row:1/span 4;max-width:96px!important}html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) .ov-steps{display:block!important}html:not(#_a):not(#_b):not(#_c):not(#_d) body[data-page=sobre]:not(#_) .sx-frame{font-size:22px!important}}
