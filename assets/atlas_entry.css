@@ -2754,3 +2754,12 @@ html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) .cx-stage{margin-top:0!imp
 html:not(#_a):not(#_b):not(#_c):not(#_d) body[data-page=cadeia]:not(#_) :is(#ep-map,#ep-map .ep-body,#summary-content>.chapters,#summary-content .question-group){padding-top:0!important;margin-top:0!important}
 html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) p.sx-src{font-size:11px!important;line-height:1.5!important}
 }
+
+/* Evidence blocks in the current system, 30 November 2026 */
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) .mx-body :is(.cf,.sub-q){background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:3px!important;box-shadow:none!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) .mx-body .cf svg,html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) .mx-body .sub-q svg{background:none!important;border:0!important;stroke:#00843e!important;stroke-width:1.25!important;fill:none!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) .mx-body :is(h3,h4,.sub-q h3){font-size:16px!important;font-weight:600!important;line-height:1.35!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) .mx-body :is(p,li,span){font-size:14px;line-height:1.55}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) .mx-body .cf b{font-size:26px!important;font-weight:400!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) :is(.ask-suggest button,.ask-suggestions button,[class*=ask] .chip){border-radius:3px!important;box-shadow:none!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #summary>h1{border-radius:3px!important}
