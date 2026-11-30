@@ -2498,3 +2498,5 @@ html:not(#_a):not(#_b):not(#_c) body:not(#_) main .pl-act li::before{font-size:v
 /* Street View link, 30 November 2026 */
 .sv-link{display:inline-block;margin-top:6px;font-size:13px!important;font-weight:600;color:#00843e!important}
 .sv-coord{display:block;font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:11px!important;color:var(--muted)}
+
+.cm-biofuel-type{display:block;width:100%;min-height:44px;margin:8px 0 16px;padding:8px;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:6px}
