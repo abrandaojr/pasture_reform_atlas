@@ -2196,3 +2196,73 @@ html body:not(#_) #more-tabs .calc-group{margin:0 0 32px;padding:20px 0 0;border
 .ill-eleven{display:block;width:100%;min-width:760px;height:auto}
 .ill-eleven text{font-family:'Roboto Slab',Georgia,serif}
 .ill-eleven g text,.ill-eleven text[font-family]{font-family:'JetBrains Mono',ui-monospace,monospace}
+
+/* Tab redesign, Cadeia map-centred stage, 30 November 2026 */
+@media(min-width:901px){
+html body:not(#_) .cx-stage{display:block!important;border:1px solid var(--line)}
+html body:not(#_) .cx-stage .cm-grid{display:block!important;position:relative;height:82vh;min-height:660px;margin:0!important}
+html body:not(#_) .cx-stage .cm-map{position:absolute!important;inset:0!important;width:auto!important;height:auto!important;min-height:0!important;margin:0!important;border:0!important}
+html body:not(#_) .cx-stage .cx-col{position:absolute;z-index:700;top:16px;left:16px;bottom:16px;width:290px;overflow:auto;background:var(--paper);border:1px solid var(--line)!important;border-right:1px solid var(--line)!important}
+html body:not(#_) .cx-stage .cm-side{position:absolute!important;z-index:700;top:16px;right:16px;bottom:16px;width:340px;max-height:none!important;overflow:auto;background:var(--paper);border:1px solid var(--line)!important;margin:0!important}
+html body:not(#_) .cx-stage .cx-journey{position:absolute;z-index:650;top:16px;left:322px;right:372px;margin:0!important;border:1px solid var(--line)!important;background:color-mix(in srgb,var(--paper) 94%,transparent)}
+html body:not(#_) .cx-stage .cx-journey svg{display:none}
+html body:not(#_) .cx-stage .cx-journey figcaption{border-top:0}
+html body:not(#_) .cx-stage .cx-journey .ij-stop{padding:8px 10px}
+html body:not(#_) .cx-stage .cx-journey .ij-stop strong{font-size:13px!important;margin:0 0 2px}
+html body:not(#_) .cx-stage .cx-journey .ij-stop p{font-size:11.5px!important;line-height:1.4;margin:0 0 4px!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+html body:not(#_) .cx-stage .cx-journey .ij-go{min-height:24px;padding:2px 8px;font-size:11.5px!important}
+html body:not(#_) .cx-stage .leaflet-top.leaflet-left{left:322px}
+html body:not(#_) .cx-stage .leaflet-top.leaflet-right{right:372px;top:150px}
+html body:not(#_) .cx-stage .cm-float-bot{left:322px!important;right:372px!important;width:auto!important;transform:none!important}
+html body:not(#_) .cx-col .cx-facts{margin:0!important;border-top:0!important;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:0!important}
+html body:not(#_) .cx-col .cx-facts>*{padding:10px 12px!important;margin:0!important;border:0!important;border-bottom:1px solid var(--line)!important}
+html body:not(#_) .cx-col .cx-facts strong,html body:not(#_) .cx-col .cx-facts b{font-size:20px!important;font-weight:500}
+html body:not(#_) .cx-col .cx-area{position:static!important;transform:none!important;width:auto!important;margin:0!important;padding:10px 12px!important;border:0!important;border-bottom:1px solid var(--line)!important;background:transparent!important}
+html body:not(#_) .cm-side .ill-ruler{margin:12px!important}
+}
+
+@media(min-width:901px){html body:not(#_) .cx-col .cx-facts{grid-template-columns:1fr!important}html body:not(#_) .cx-col .cx-facts>*{display:flex!important;align-items:baseline;gap:8px}html body:not(#_) .cx-stage .leaflet-top.leaflet-left{top:150px}}
+
+/* Tab redesign, Saiba mais user-focused, 30 November 2026 */
+html body:not(#_) #more-tabs .more-head h2::before{content:"5"}
+.ux-list{border-top:1px solid var(--line)}
+.ux-item{border-bottom:1px solid var(--line)}
+.ux-item>summary{list-style:none;display:grid;grid-template-columns:64px minmax(0,1fr) 32px;gap:16px;align-items:start;padding:22px 0;cursor:pointer}
+.ux-item>summary::-webkit-details-marker{display:none}
+.ux-n{font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:13px!important;color:#00843e;padding-top:4px}
+.ux-q small{display:block;font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:11px!important;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.ux-q strong{display:block;font-size:22px!important;font-weight:300!important;line-height:1.3;color:var(--ink)}
+.ux-a{display:block;margin-top:8px;font-size:15px!important;color:var(--muted);line-height:1.5;max-width:70ch}
+.ux-a b{font-size:20px!important;font-weight:500;color:var(--ink);margin-right:4px}
+.ux-go{font-size:26px;font-weight:300;color:#00843e;line-height:1;transition:transform .18s;text-align:right}
+.ux-item[open] .ux-go{transform:rotate(45deg)}
+.ux-item>summary:hover .ux-q strong{color:#00843e}
+.ux-body{padding:0 0 32px 80px}
+@media(max-width:700px){.ux-item>summary{grid-template-columns:36px minmax(0,1fr) 24px;gap:10px}.ux-body{padding:0 0 24px}}
+html body:not(#_) #more-tabs .more-head{grid-template-columns:1fr!important;gap:12px!important}
+
+/* Tab redesign, Comparar user-focused, 30 November 2026 */
+html body:not(#_) .rk-group{display:block!important;margin:0 0 40px;padding:24px 0 0;border-top:1px solid var(--ink)}
+html body:not(#_) .rk-group>h2.main-question{display:flex!important;align-items:center;gap:12px;font-size:24px!important;font-weight:300!important;margin:0 0 12px!important}
+html body:not(#_) .rk-group>h2.main-question svg{width:22px;height:22px;stroke:#00843e;stroke-width:1.25}
+html body:not(#_) .rk-art{margin:0!important;padding:0!important;border:0!important;background:transparent!important}
+.rk-row{border-bottom:1px solid var(--line)}
+.rk-row>summary{list-style:none;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,4fr) minmax(0,3fr) 28px;gap:20px;align-items:center;padding:16px 0;cursor:pointer}
+.rk-row>summary::-webkit-details-marker{display:none}
+html body:not(#_) .rk-q .subquestion{font-size:16px!important;font-weight:500!important;margin:0!important;font-family:'Roboto Slab',Georgia,serif!important;letter-spacing:0!important;text-transform:none!important;color:var(--ink)}
+html body:not(#_) .rk-q .subquestion span{font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:11px;color:#00843e;margin-right:8px}
+html body:not(#_) .rk-a .episode-answer{font-size:14px!important;margin:0!important;color:var(--muted);line-height:1.45}
+html body:not(#_) .rk-r .ill-rank{margin:0!important;padding:0!important;border:0!important;background:transparent!important}
+html body:not(#_) .rk-r .ill-rank p{font-size:11px!important;margin:2px 0 0!important}
+html body:not(#_) .rk-r .pt-line{margin:14px 0 4px!important}
+.rk-row .ux-go{font-size:24px;font-weight:300;color:#00843e;text-align:right;transition:transform .18s}
+.rk-row[open] .ux-go{transform:rotate(45deg)}
+.rk-row>summary:hover .subquestion{color:#00843e!important}
+.rk-body{padding:0 0 24px}
+@media(max-width:800px){.rk-row>summary{grid-template-columns:minmax(0,1fr) 24px}.rk-a,.rk-r{grid-column:1}.rk-row>summary .ux-go{grid-row:1;grid-column:2}}
+html body:not(#_) .rk-group>h2.main-question{background:transparent!important;color:var(--ink)!important;padding:0!important;min-height:0!important;border:0!important;box-shadow:none!important}
+html body:not(#_) #series{counter-reset:rkg}html body:not(#_) .rk-group{counter-increment:rkg}html body:not(#_) .rk-group>h2.main-question::before{content:counter(rkg);font-size:40px;font-weight:300;color:#00843e;line-height:1;margin-right:4px}
+
+/* Tab redesign, Município vignettes, 30 November 2026 */
+.mx-vig{display:block;width:calc(100% + 64px);height:auto;margin:-28px -32px 20px;border-bottom:1px solid var(--line)}
+@media(max-width:860px){.mx-vig{width:calc(100% + 36px);margin:-22px -18px 16px}}
