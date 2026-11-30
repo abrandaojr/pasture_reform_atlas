@@ -1878,3 +1878,17 @@ body[data-page="Atlas"] #summary>h1{display:block}body[data-page="Atlas"] #summa
 @media(max-width:560px){.ill-strip{grid-template-columns:1fr}#summary>h1{display:block}#summary>h1::before{display:block;width:48px;height:48px;margin-bottom:8px}}
 @media(max-width:700px){#bottom-nav,#bottom-nav *{font-size:10.5px!important;letter-spacing:-.2px;word-break:keep-all;overflow-wrap:normal;hyphens:none}}
 @media print{.ill-strip{grid-template-columns:repeat(4,1fr);gap:8px}.ill-step div>span{font-size:9pt}.notice h2::before{display:none}}
+
+/* Tab redesign, Município, 30 November 2026 */
+.ill-portrait{margin:8px 0 20px;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.ill-portrait svg{display:block;width:100%;height:auto}
+.ill-portrait svg text{font-family:'Roboto Slab',Georgia,serif}
+.ill-note{font-size:13px!important;line-height:1.5;color:var(--muted);margin:0!important;padding:10px 16px 12px;max-width:none!important;border-top:1px solid var(--line)}
+.ill-note b{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#00843e;color:#fff;font-size:11px}
+#municipal-overview{counter-reset:sumstep}#municipal-overview tr.verdict{counter-increment:sumstep}#municipal-overview a.sum-topic::before{content:counter(sumstep);display:inline-grid;place-items:center;width:20px;height:20px;margin-right:6px;border-radius:50%;background:#00843e;color:#fff;font-size:11px;vertical-align:1px}
+#municipal-overview .ill-chapnav .ill-n{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#00843e;color:#fff;font-size:12px!important;line-height:22px!important;flex:0 0 22px}
+.ill-chapnav{position:sticky;top:56px;z-index:900;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:8px;margin:12px 0 16px;background:color-mix(in srgb,var(--bg,#f5f6f0) 92%,transparent);backdrop-filter:blur(6px);border-radius:999px;border:1px solid var(--line)}
+#municipal-overview .ill-chapnav a{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;padding:6px 14px 6px 6px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:14px}
+#municipal-overview .ill-chapnav a.on,#municipal-overview .ill-chapnav a:hover{background:#003a34;color:#fff}
+@media(max-width:700px){.ill-chapnav{top:auto;position:relative}.ill-portrait{overflow-x:auto}.ill-portrait svg{width:760px;max-width:none}.ill-note{position:sticky;left:0;width:calc(100vw - 34px)}}
+@media print{.ill-chapnav{display:none}.ill-portrait{break-inside:avoid}}
