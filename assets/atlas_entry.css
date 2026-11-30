@@ -2140,3 +2140,59 @@ html body:not(#_) .sx-lead{font-size:clamp(20px,2vw,26px)!important;line-height:
 .sx-more>summary{cursor:pointer;padding:14px 0;font-size:15px!important;color:#00843e;font-weight:500}
 .sx-note{font-size:13px!important;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:0!important}
 @media(max-width:860px){.sx-sec{grid-template-columns:1fr;gap:16px;padding:28px 0 40px}.sx-label{position:static;flex-direction:row;align-items:baseline}.sx-num{font-size:40px}html body:not(#_) .sx-facts{grid-template-columns:1fr 1fr}html body:not(#_) .sx-facts span:nth-child(3){border-left:0!important;padding-left:0!important}html body:not(#_) .sx-facts span:nth-child(n+3){border-top:1px solid var(--line)!important}}
+
+/* Tab redesign, Sobre framework, 30 November 2026 */
+.sx-hero{padding:8px 0 56px}
+html body:not(#_) .sx-frame{font-size:clamp(26px,3vw,40px)!important;line-height:1.2;letter-spacing:-.02em;font-weight:300;max-width:28ch!important;margin:0 0 32px!important;color:var(--ink)}
+html body:not(#_) .sx-hero>.ep-q,html body:not(#_) .sx-evidence>.ep-q{display:none!important}
+.sx-dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:0;border-top:1px solid var(--line)}
+.sx-dl>div{padding:16px 20px 16px 0}
+.sx-dl>div+div{padding-left:20px;border-left:1px solid var(--line)}
+.sx-dl dt{font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:11px!important;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.sx-dl dd{margin:0;font-size:15px!important;line-height:1.65;color:var(--ink)}
+.sx-src{margin:12px 0 0!important;font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:11px!important;letter-spacing:.04em;color:var(--muted)}
+.sx-evidence{margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+html body:not(#_) .sx-ev-lead{font-size:18px!important;font-weight:500;margin:0 0 12px!important}
+.sx-ctx .sx-num,.sx-sup .sx-num{display:none}
+html body:not(#_) .sx-est{margin:0 0 20px!important;padding:12px 16px;border-left:3px solid #c97327;background:#fbf6ef;font-size:14px!important;line-height:1.55;max-width:70ch!important}
+.sx-sup .sx-title{color:var(--muted)}
+@media(max-width:860px){.sx-dl{grid-template-columns:1fr}.sx-dl>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+
+/* Tab redesign, Saiba mais, 30 November 2026 */
+html body:not(#_) #more-tabs{margin:64px 0 0!important;padding:40px 0 0!important;border:0!important;border-top:1px solid var(--ink)!important;background:transparent!important}
+html body:not(#_) #more-tabs .more-head{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:40px;align-items:end;margin:0 0 24px}
+html body:not(#_) #more-tabs .more-head h2{font-size:clamp(30px,3.4vw,44px)!important;font-weight:300!important;letter-spacing:-.02em;line-height:1.05;margin:0!important}
+html body:not(#_) #more-tabs .more-head h2::before{content:"5";display:block;font-size:56px;line-height:1;color:#00843e;margin-bottom:8px}
+html body:not(#_) #more-tabs .profile-next{display:flex;gap:28px;justify-content:flex-start;flex-wrap:wrap}
+html body:not(#_) #more-tabs .profile-next a{padding:0!important;border:0!important;background:none!important;font-size:15px!important;font-weight:500;color:#00843e;text-decoration:none}
+html body:not(#_) #more-tabs .profile-next a::after{content:" →";display:inline-block;transition:transform .18s}
+html body:not(#_) #more-tabs .profile-next a:hover::after{transform:translateX(3px)}
+html body:not(#_) #more-tabs .more-tablist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:0 0 32px;padding:0!important;border:1px solid var(--line);background:var(--paper)}
+html body:not(#_) #more-tabs .more-tablist button{min-height:52px;padding:12px 18px;border:0!important;border-left:1px solid var(--line)!important;background:transparent;color:var(--ink);font-size:15px!important;text-align:left}
+html body:not(#_) #more-tabs .more-tablist button:first-child{border-left:0!important}
+html body:not(#_) #more-tabs .more-tablist button[aria-selected=true]{background:#003a34;color:#fff}
+html body:not(#_) #more-tabs .topic-stack{display:block}
+html body:not(#_) #more-tabs .topic-block{margin:0 0 40px!important;padding:28px 0 0!important;border:0!important;border-top:1px solid var(--line)!important;background:transparent!important}
+html body:not(#_) #more-tabs .story-kicker,html body:not(#_) #more-tabs .theme-kicker{font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:11px!important;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+html body:not(#_) #more-tabs .story-headline,html body:not(#_) #more-tabs .calc-title{font-size:24px!important;font-weight:300!important;line-height:1.25;margin:6px 0 20px!important}
+html body:not(#_) #more-tabs :is(.cq-grid,.theme-grid,.mi-grid){display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:0!important;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+html body:not(#_) #more-tabs :is(.cq,.theme-card,.mi){margin:0!important;padding:18px 20px!important;border:0!important;border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important;background:var(--paper)!important;text-align:left}
+html body:not(#_) #more-tabs .cq h4{font-size:15px!important;font-weight:500!important;line-height:1.35;margin:0 0 8px!important}
+html body:not(#_) #more-tabs .cq h4 svg,html body:not(#_) #more-tabs .mi-ic svg{width:20px;height:20px;stroke:#00843e;stroke-width:1.25;fill:none}
+html body:not(#_) #more-tabs .cq-big{font-size:30px!important;font-weight:300!important;line-height:1.1;margin:4px 0!important}
+html body:not(#_) #more-tabs .cq-note,html body:not(#_) #more-tabs .cq-foot{font-size:13px!important;line-height:1.55;color:var(--muted)}
+html body:not(#_) #more-tabs .cq-foot{border-top:1px solid var(--line);padding-top:10px;margin-top:12px!important;max-width:none!important}
+html body:not(#_) #more-tabs .theme-card[aria-pressed=true],html body:not(#_) #more-tabs .theme-card.is-on{background:#003a34!important;color:#fff}
+html body:not(#_) #more-tabs .calc-steps{list-style:none;margin:0 0 32px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:1px solid var(--line);background:var(--paper)}
+html body:not(#_) #more-tabs .calc-steps li{margin:0;padding:16px;border-left:1px solid var(--line);background:none!important}
+html body:not(#_) #more-tabs .calc-steps li:first-child{border-left:0}
+html body:not(#_) #more-tabs .calc-steps .cs-n{display:block;font-size:32px;font-weight:300;color:#00843e;line-height:1;margin-bottom:8px;background:none!important;width:auto;height:auto}
+html body:not(#_) #more-tabs .calc-steps p{font-size:13px!important;color:var(--muted);margin:4px 0 0!important}
+html body:not(#_) #more-tabs .calc-group{margin:0 0 32px;padding:20px 0 0;border-top:1px solid var(--line)}
+@media(max-width:860px){html body:not(#_) #more-tabs .more-head{grid-template-columns:1fr;gap:12px}html body:not(#_) #more-tabs .calc-steps{grid-template-columns:1fr}html body:not(#_) #more-tabs .calc-steps li{border-left:0;border-top:1px solid var(--line)}}
+
+/* Tab redesign, eleven-indicator drawing, 30 November 2026 */
+.ill-eleven-wrap{margin:8px 0 0;padding:20px 24px;border:1px solid var(--line);border-top:1px solid var(--ink);background:var(--paper);overflow-x:auto}
+.ill-eleven{display:block;width:100%;min-width:760px;height:auto}
+.ill-eleven text{font-family:'Roboto Slab',Georgia,serif}
+.ill-eleven g text,.ill-eleven text[font-family]{font-family:'JetBrains Mono',ui-monospace,monospace}
