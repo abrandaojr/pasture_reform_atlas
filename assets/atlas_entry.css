@@ -2516,3 +2516,8 @@ html:not(#_a):not(#_b):not(#_c) body[data-page=Atlas]:not(#_) #summary>h1{font-s
 
 /* Supply chain symbols, 30 November 2026 */
 .sc-row i,html body:not(#_) .cm-float-bot [data-chip=stage] button i,html body:not(#_) .cm-key i{width:10px!important;height:10px!important;border-radius:50%!important;box-shadow:0 0 0 1.5px #fff,0 0 0 2.5px rgba(0,0,0,.18)!important;display:inline-block}
+
+/* Coordinate precision, 30 November 2026 */
+html body:not(#_) .prec{margin:6px 0 0!important;font-size:12px!important;line-height:1.4;color:var(--ink);display:block;max-width:none!important}html body:not(#_) .prec i{display:inline-block;vertical-align:-1px;margin-right:6px}
+.prec i{width:10px;height:10px;border-radius:50%!important;display:inline-block;flex:0 0 10px}
+.prec-high i{background:#1f6b4a}.prec-medium i{background:#a78424}.prec-low i{background:#a63d40}
