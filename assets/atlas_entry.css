@@ -2492,3 +2492,9 @@ html:not(#_a):not(#_b) body:not(#_) main :is(p.sx-src,p.slide-credit,p.story-kic
 html:not(#_a):not(#_b):not(#_c) body:not(#_) main :is(.mx-verdict,.mx-num,.sx-num,.p1-big b){font-size:var(--t-xl)!important;line-height:1.05!important;font-weight:300!important;margin:0 0 var(--s1)!important}
 html:not(#_a):not(#_b):not(#_c) body:not(#_) main .rkc-n{font-size:var(--t-m)!important;font-weight:600!important;line-height:1.3!important}
 html:not(#_a):not(#_b):not(#_c) body:not(#_) main .pl-act li::before{font-size:var(--t-l)!important}
+.biofuel-layer{margin-block:16px;border-top:1px solid var(--line);padding-top:8px}.biofuel-layer summary{min-height:44px;cursor:pointer}.biofuel-layer select{display:block;width:100%;min-height:44px;margin-block:8px;background:var(--paper);color:var(--ink);font:inherit;border:1px solid var(--line);border-radius:6px;padding:8px}.biofuel-layer input{width:20px;height:20px;flex:none}.biofuel-layer .biofuel-note{font-size:14px;line-height:1.5}
+.biofuel-layer .biofuel-choice{display:flex;align-items:center;gap:8px;min-height:44px;font-size:18px}
+
+/* Street View link, 30 November 2026 */
+.sv-link{display:inline-block;margin-top:6px;font-size:13px!important;font-weight:600;color:#00843e!important}
+.sv-coord{display:block;font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:11px!important;color:var(--muted)}
