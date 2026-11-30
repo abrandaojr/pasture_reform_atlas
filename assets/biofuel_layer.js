@@ -3,7 +3,7 @@ export async function mount(map, sheet, lang, options={}) {
   const panel=document.createElement('details');
   panel.className='biofuel-layer';panel.hidden=!!options.menu;
   const summary=document.createElement('summary');summary.textContent=tr('Usinas de biocombustíveis','Biofuel plants');panel.append(summary);
-  const body=document.createElement('div');panel.append(body);sheet.insertBefore(panel,sheet.querySelector('.slide-credit'));
+  const body=document.createElement('div');panel.append(body);(sheet.querySelector('.sc-layer')||sheet).insertBefore(panel,sheet.querySelector('.sc-layer')?null:sheet.querySelector('.slide-credit'));
   let data,group=L.layerGroup(),generation=0;
   function label(text,node){const l=document.createElement('label');l.className='biofuel-choice';l.append(node,document.createTextNode(text));body.append(l);return l;}
   const enabled=document.createElement('input');enabled.type='checkbox';label(tr('Mostrar usinas no mapa','Show plants on map'),enabled);
