@@ -2740,3 +2740,17 @@ html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #ask-open .ask-cow{display
 html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #ask-open::before{content:none!important;display:none!important}
 html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #brand .mvp-tag{display:inline-flex!important}
 @media(max-width:1600px){html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #brand .mvp-tag b{display:none!important}}
+
+/* Phone review, 30 November 2026 */
+@media(max-width:700px){
+html:not(#_a):not(#_b):not(#_c):not(#_d) body[data-page=cadeia]:not(#_) #ep-trip{display:none!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body[data-page=cadeia]:not(#_) #chain-map-top{padding-top:0!important;margin-top:0!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body[data-page=cadeia]:not(#_) #ep-map{padding-top:0!important;margin-top:8px!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) .sx-diagram{display:none!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) .sx-dl[hidden]{display:grid!important;grid-template-columns:1fr!important}
+}
+@media(max-width:700px){
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) .cx-stage{margin-top:0!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body[data-page=cadeia]:not(#_) :is(#ep-map,#ep-map .ep-body,#summary-content>.chapters,#summary-content .question-group){padding-top:0!important;margin-top:0!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) p.sx-src{font-size:11px!important;line-height:1.5!important}
+}
