@@ -2558,3 +2558,6 @@ html:not(#_a):not(#_b) body:not(#_) .mx-panel>.mx-verdict{align-self:end}
 html:not(#_a):not(#_b) body:not(#_) .mx-panel>.mx-more{align-self:end}
 html:not(#_a):not(#_b) body:not(#_) .mx-panel.is-open{grid-row:span 8}
 html:not(#_a):not(#_b) body:not(#_) .mx-panel>.mx-head{display:flex!important;align-items:baseline;height:52px;min-height:0}html:not(#_a):not(#_b) body:not(#_) .mx-panel:first-child>.mx-head{align-items:flex-end;padding-bottom:6px}
+html body:not(#_) .ux-body .theme-picker>.theme-intro,html body:not(#_) .ux-body .theme-picker>.theme-grid{display:none!important}
+html:not(#_a):not(#_b):not(#_c) body:not(#_) #more-tabs .ux-body .theme-picker>:is(.theme-intro,.theme-grid){display:none!important}
+.ix-wrap{overflow-x:auto}.ix-table{width:100%;border-collapse:collapse}html body:not(#_) .ix-table :is(th,td){padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:14px!important;vertical-align:top}html body:not(#_) .ix-table thead th{font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:11px!important;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:400!important}.ix-table td:first-child{color:#00843e;font-family:'JetBrains Mono',ui-monospace,monospace}html body:not(#_) .ix-v{font-weight:600!important;white-space:nowrap}
