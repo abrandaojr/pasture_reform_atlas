@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("slaughterhouse_MG_g1130",[{"id":"g1130:0xa175b9c17398df:0x8ba268eb59976a58","name":"ABATEDOURO FRIGORÍFICO REAL MINAS","category":"slaughterhouse","municipality":"3123908","lat":-20.7964247,"lon":-44.0634379,"source":"Google Maps","place":"Entre Rios de Minas · MG","google_category":"Abatedouro","precision":"medium"}]);

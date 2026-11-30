@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("grain_trader_MA_g1130",[{"id":"g1130:0x92d5eff670593ba1:0xeed8a567ee2cea9e","name":"GOLD GRÃOS AGRONEGÓCIOS","category":"grain_trader","municipality":"2101400","lat":-7.522516,"lon":-46.0473451,"source":"Google Maps","place":"Balsas · MA","google_category":"Corretora","precision":"medium"}]);

@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("grain_trader_DF_g1130",[{"id":"g1130:0x935a3bc16465bb5f:0x68d4eed4efb5ebba","name":"FJ Trading (Commodities Agrícolas)","category":"grain_trader","municipality":"5300108","lat":-15.8400168,"lon":-47.97493,"source":"Google Maps","place":"Brasília · DF","google_category":"Corretora","precision":"medium"}]);

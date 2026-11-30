@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("grain_terminal_PI_g1130",[{"id":"g1130:0x7ec232a08c24e39:0x25d059187b02123","name":"COMPANHIA PORTO PIAUÍ","category":"grain_terminal","municipality":"2205706","lat":-2.8755379,"lon":-41.6473408,"source":"Google Maps","place":"Luís Correia · PI","google_category":"Porto fluvial","precision":"medium"}]);

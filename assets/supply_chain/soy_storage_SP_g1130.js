@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("soy_storage_SP_g1130",[{"id":"g1130:0x94c0f232dc1da38f:0x41692eee22159bf4","name":"Silo Agro","category":"soy_storage","municipality":"3500550","lat":-22.8659056,"lon":-49.2255167,"source":"Google Maps","place":"Águas de Santa Bárbara · SP","google_category":"Serviço agrícola","precision":"medium"}]);

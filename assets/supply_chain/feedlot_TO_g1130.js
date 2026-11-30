@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("feedlot_TO_g1130",[{"id":"g1130:0x93370900682111a3:0x1f4b569b04535941","name":"Agropecuária Pillati - Confinamento","category":"feedlot","municipality":"1707009","lat":-11.6168125,"lon":-46.9758125,"source":"Google Maps","place":"Dianópolis · TO","google_category":"Fazenda de gado","precision":"medium"}]);

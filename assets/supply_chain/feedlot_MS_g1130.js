@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("feedlot_MS_g1130",[{"id":"g1130:0x948b3d7483160845:0xe5f07c9d8b96cdbc","name":"Agropecuária Guaxuma - Confinamento Bovino","category":"feedlot","municipality":"5004304","lat":-23.7132581,"lon":-54.5412931,"source":"Google Maps","place":"Iguatemi · MS","google_category":"Fazenda de gado","precision":"medium"}]);

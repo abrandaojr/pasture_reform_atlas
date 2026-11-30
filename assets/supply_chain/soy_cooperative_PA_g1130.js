@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("soy_cooperative_PA_g1130",[{"id":"g1130:0x92a571562f74bfa1:0xce5c8d785ed8be23","name":"Cooperativa Agroindustrial Frutos da Amazônia - COAFRA","category":"soy_cooperative","municipality":"1502400","lat":-1.4327805,"lon":-47.6804866,"source":"Google Maps","place":"Castanhal · PA","google_category":"Cooperativa","precision":"medium"}]);

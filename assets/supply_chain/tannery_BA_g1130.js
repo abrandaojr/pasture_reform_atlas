@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("tannery_BA_g1130",[{"id":"g1130:0x716b904296dc391:0x39ca8b6842fe33db","name":"GJM INDUSTRIA DE COUROS","category":"tannery","municipality":"2900702","lat":-12.0874478,"lon":-38.3528254,"source":"Google Maps","place":"Alagoinhas · BA","google_category":"Fornecedor de artigos de couro","precision":"medium"}]);

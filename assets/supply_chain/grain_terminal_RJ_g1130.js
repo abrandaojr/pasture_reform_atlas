@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("grain_terminal_RJ_g1130",[{"id":"g1130:0x997f5bb40d3665:0x246d65313508ebf2","name":"Porto do Rio de Janeiro","category":"grain_terminal","municipality":"3304557","lat":-22.8980824,"lon":-43.1808089,"source":"Google Maps","place":"Rio de Janeiro · RJ","google_category":"Porto","precision":"medium"}]);

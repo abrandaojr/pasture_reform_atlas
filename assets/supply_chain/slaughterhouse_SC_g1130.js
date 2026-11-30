@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("slaughterhouse_SC_g1130",[{"id":"g1130:0x94d8aee02e94b3bb:0x250a60ab76c4925e","name":"Abatedouro Três Irmãos ltda","category":"slaughterhouse","municipality":"4213500","lat":-27.1937017,"lon":-48.6182981,"source":"Google Maps","place":"Porto Belo · SC","google_category":"Abatedouro","precision":"medium"}]);

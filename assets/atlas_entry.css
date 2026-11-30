@@ -2531,3 +2531,30 @@ html body:not(#_) .sc-sub-src li{display:flex;justify-content:space-between;gap:
 .sc-sub-src em{font-style:normal;color:var(--muted);font-family:'JetBrains Mono',ui-monospace,monospace!important}
 .sc-sub-src i{display:inline-block;width:8px;height:8px;border-radius:50%!important;margin-right:6px}
 .pr-high{background:#1f6b4a}.pr-medium{background:#a78424}.pr-low{background:#a63d40}
+
+/* Saiba mais as a question grid, 30 November 2026 */
+html:not(#_a):not(#_b) body:not(#_) #more-tabs .profile-next{display:none!important}
+html:not(#_a):not(#_b) body:not(#_) #more-tabs .more-head h2{font-size:var(--t-l)!important;margin:0 0 var(--s2)!important}
+html:not(#_a):not(#_b) body:not(#_) .ux-list{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:0!important;border-top:1px solid var(--ink);border-left:1px solid var(--line)}
+html:not(#_a):not(#_b) body:not(#_) .ux-item{border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+html:not(#_a):not(#_b) body:not(#_) .ux-item>summary{display:grid!important;grid-template-columns:40px minmax(0,1fr) 28px!important;grid-template-rows:auto auto;gap:6px 16px!important;padding:24px 28px!important;min-height:180px;align-content:start}
+html:not(#_a):not(#_b) body:not(#_) .ux-n{grid-row:1/span 2;width:40px;height:40px;font-size:0!important;background-color:#00843e;-webkit-mask:var(--ux-ic) center/contain no-repeat;mask:var(--ux-ic) center/contain no-repeat}
+.ux-item:nth-child(1){--ux-ic:url(icons/map.svg)}.ux-item:nth-child(2){--ux-ic:url(icons/conditions.svg)}.ux-item:nth-child(3){--ux-ic:url(icons/ranking.svg)}.ux-item:nth-child(4){--ux-ic:url(icons/fontes.svg)}.ux-item:nth-child(n+5){--ux-ic:url(icons/note.svg)}
+html:not(#_a):not(#_b) body:not(#_) .ux-q strong{font-size:var(--t-m)!important;font-weight:600!important;line-height:1.35!important;margin:2px 0 0}
+html:not(#_a):not(#_b) body:not(#_) .ux-a{margin-top:12px!important;font-size:var(--t-s)!important}
+html:not(#_a):not(#_b) body:not(#_) .ux-a b{display:block;font-size:var(--t-xl)!important;font-weight:300!important;line-height:1.05;color:var(--ink);margin:0 0 4px}
+html:not(#_a):not(#_b) body:not(#_) .ux-go{grid-column:3;grid-row:1;font-size:24px!important;align-self:start}
+html:not(#_a):not(#_b) body:not(#_) .ux-item[open]{grid-column:1/-1;background:#fbfcfa}
+html:not(#_a):not(#_b) body:not(#_) .ux-item[open]>summary{min-height:0;border-bottom:1px solid var(--line)}
+html:not(#_a):not(#_b) body:not(#_) .ux-body{padding:24px 28px 32px!important}
+@media(max-width:760px){html:not(#_a):not(#_b) body:not(#_) .ux-list{grid-template-columns:1fr!important}html:not(#_a):not(#_b) body:not(#_) .ux-item>summary{min-height:0;padding:18px 16px!important}html:not(#_a):not(#_b) body:not(#_) .ux-body{padding:16px!important}}
+
+/* Municipality panels aligned on shared rows, 30 November 2026 */
+html:not(#_a):not(#_b) body:not(#_) .mx-grid{grid-auto-rows:auto}
+html:not(#_a):not(#_b) body:not(#_) .mx-panel{display:grid!important;grid-template-rows:subgrid;grid-row:span 8;row-gap:0;align-content:start}
+html:not(#_a):not(#_b) body:not(#_) .mx-panel>*{align-self:start}
+html:not(#_a):not(#_b) body:not(#_) .mx-panel>.mx-head{align-self:end;min-height:48px;margin-bottom:8px!important}
+html:not(#_a):not(#_b) body:not(#_) .mx-panel>.mx-verdict{align-self:end}
+html:not(#_a):not(#_b) body:not(#_) .mx-panel>.mx-more{align-self:end}
+html:not(#_a):not(#_b) body:not(#_) .mx-panel.is-open{grid-row:span 8}
+html:not(#_a):not(#_b) body:not(#_) .mx-panel>.mx-head{display:flex!important;align-items:baseline;height:52px;min-height:0}html:not(#_a):not(#_b) body:not(#_) .mx-panel:first-child>.mx-head{align-items:flex-end;padding-bottom:6px}

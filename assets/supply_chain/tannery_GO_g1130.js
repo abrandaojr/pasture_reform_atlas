@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("tannery_GO_g1130",[{"id":"g1130:0x935e6787466e28d7:0x4835ffbb422e4570","name":"Coming Ind. e Com. de Couros Ltda","category":"tannery","municipality":"5221403","lat":-16.6035298,"lon":-49.5002578,"source":"Google Maps","place":"Trindade · GO","google_category":"Fabricante","precision":"medium"}]);

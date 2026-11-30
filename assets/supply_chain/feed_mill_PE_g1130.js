@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("feed_mill_PE_g1130",[{"id":"g1130:0x7a82ffc2613aac9:0xdfe051a5eb513695","name":"Durancho Nutrição Animal","category":"feed_mill","municipality":"2610905","lat":-8.3743319,"lon":-36.7152675,"source":"Google Maps","place":"Pesqueira · PE","google_category":"Agricultura e pecuária","precision":"medium"}]);

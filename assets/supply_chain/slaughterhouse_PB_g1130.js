@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("slaughterhouse_PB_g1130",[{"id":"g1130:0x7a4997670f01ae9:0x8bb46cd05b8b8008","name":"Frigorífico Boi Bom","category":"slaughterhouse","municipality":"2512036","lat":-6.4028703,"lon":-38.4961809,"source":"Google Maps","place":"Poço Dantas · PB","google_category":"Abatedouro","precision":"medium"}]);

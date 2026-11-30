@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("grain_trader_GO_g1130",[{"id":"g1130:0x935ef146b0c3ae7b:0xa40008cda0c75af8","name":"Três Pontos Commodities","category":"grain_trader","municipality":"5205109","lat":-18.1532894,"lon":-47.9323141,"source":"Google Maps","place":"Catalão · GO","google_category":"Serviço agrícola","precision":"medium"}]);

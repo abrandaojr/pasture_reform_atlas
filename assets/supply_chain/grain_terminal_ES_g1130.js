@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("grain_terminal_ES_g1130",[{"id":"g1130:0xb83dbdcfaa1613:0x3108b029b113e3c2","name":"Porto de Vila Velha","category":"grain_terminal","municipality":"3205200","lat":-20.3265388,"lon":-40.3313363,"source":"Google Maps","place":"Vila Velha · ES","google_category":"Porto","precision":"medium"}]);

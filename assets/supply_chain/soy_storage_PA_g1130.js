@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("soy_storage_PA_g1130",[{"id":"g1130:0x9318cf00052ca02b:0xaeb4073ea34614d4","name":"Soy Brasil","category":"soy_storage","municipality":"1506708","lat":-9.4618341,"lon":-50.4391426,"source":"Google Maps","place":"Santana do Araguaia · PA","google_category":"Armazém","precision":"medium"}]);

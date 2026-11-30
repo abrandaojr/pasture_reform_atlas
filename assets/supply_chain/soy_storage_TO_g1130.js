@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("soy_storage_TO_g1130",[{"id":"g1130:0x93399bb7db870c9f:0xb218d7e67d5a84ef","name":"Silo Ouro Safra - Santa Rosa do Tocantins - TO","category":"soy_storage","municipality":"1718907","lat":-11.4499713,"lon":-48.1034349,"source":"Google Maps","place":"Santa Rosa do Tocantins · TO","google_category":"Armazém","precision":"medium"}]);

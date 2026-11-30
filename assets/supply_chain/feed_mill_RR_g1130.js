@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("feed_mill_RR_g1130",[{"id":"g1130:0x8d930d4364c502ab:0x16995a7c22c50995","name":"Industria e Comercio de Rações Criação","category":"feed_mill","municipality":"1400100","lat":2.9207111,"lon":-60.716792,"source":"Google Maps","place":"Boa Vista · RR","google_category":"Fabricante de ração para animais","precision":"medium"}]);

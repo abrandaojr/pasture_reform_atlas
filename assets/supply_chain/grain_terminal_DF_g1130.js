@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("grain_terminal_DF_g1130",[{"id":"g1130:0x935986674cb698e5:0xe1902e5bbab60d97","name":"Porto Seco do Distrito Federal, Logserve.","category":"grain_terminal","municipality":"5300108","lat":-16.0424424,"lon":-47.9564384,"source":"Google Maps","place":"Brasília · DF","google_category":"Serviço de logística","precision":"medium"}]);

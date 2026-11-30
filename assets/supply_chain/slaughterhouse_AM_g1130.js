@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("slaughterhouse_AM_g1130",[{"id":"g1130:0x926c1b9b0a4524f9:0x89ae1d640a5d3800","name":"Frigorifico Amazonas","category":"slaughterhouse","municipality":"1302603","lat":-3.0600894,"lon":-59.9478864,"source":"Google Maps","place":"Manaus · AM","google_category":"Instalação de armazenamento a frio","precision":"medium"}]);

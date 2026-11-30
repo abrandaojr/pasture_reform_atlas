@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("soy_storage_SC_g1130",[{"id":"g1130:0x95217357e05fef57:0xb4b47f58fa7a076f","name":"Armazém","category":"soy_storage","municipality":"4219002","lat":-28.4624762,"lon":-49.2892129,"source":"Google Maps","place":"Urussanga · SC","google_category":"","precision":"medium"}]);

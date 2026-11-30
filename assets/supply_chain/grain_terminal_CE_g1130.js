@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("grain_terminal_CE_g1130",[{"id":"g1130:0x7c0d00f66a1f00b:0x243d911b0f5dcc55","name":"Porto do Pecém","category":"grain_terminal","municipality":"2312403","lat":-3.5495406,"lon":-38.8108348,"source":"Google Maps","place":"São Gonçalo do Amarante · CE","google_category":"Porto","precision":"medium"}]);

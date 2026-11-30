@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("soy_cooperative_RR_g1130",[{"id":"g1130:0x8d9305da980cda03:0x6f6f0d1dfae99bd6","name":"Cooperativa Agropecuária de Roraima","category":"soy_cooperative","municipality":"1400100","lat":2.8159973,"lon":-60.685097,"source":"Google Maps","place":"Boa Vista · RR","google_category":"Cooperativa agrícola","precision":"medium"}]);

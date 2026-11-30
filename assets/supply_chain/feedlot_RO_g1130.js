@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("feedlot_RO_g1130",[{"id":"g1130:0x93c7d74bc7c14bdf:0x139c35b4df5d3de6","name":"Embarque Bovino - Confinamento da Faz. Santa Rita","category":"feedlot","municipality":"1100379","lat":-12.0733428,"lon":-61.8930214,"source":"Google Maps","place":"Alto Alegre dos Parecis · RO","google_category":"Fazenda de gado","precision":"medium"}]);

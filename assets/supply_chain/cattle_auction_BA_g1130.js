@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("cattle_auction_BA_g1130",[{"id":"g1130:0x7161dca58769d2f:0x53ab630439bf1307","name":"Programa Leilões Nordeste","category":"cattle_auction","municipality":"2927408","lat":-12.9807494,"lon":-38.4559731,"source":"Google Maps","place":"Salvador · BA","google_category":"Casa de leilões de gado","precision":"medium"}]);

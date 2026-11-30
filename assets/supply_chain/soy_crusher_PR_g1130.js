@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("soy_crusher_PR_g1130",[{"id":"g1130:0x94f371000b3c1259:0xddd004cd5d40e659","name":"Esmagadora de Soja Cvale Palotina","category":"soy_crusher","municipality":"4117909","lat":-24.3396175,"lon":-53.8598201,"source":"Google Maps","place":"Palotina · PR","google_category":"Fabricante","precision":"medium"}]);

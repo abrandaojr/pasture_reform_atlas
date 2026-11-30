@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("slaughterhouse_ES_g1130",[{"id":"g1130:0xb7a771172e1905:0xf05eafc4df3bcc45","name":"FRILAV - Frigorífico Lavagnoli LTDA.","category":"slaughterhouse","municipality":"3201506","lat":-19.566622,"lon":-40.6291109,"source":"Google Maps","place":"Colatina · ES","google_category":"Abatedouro","precision":"medium"}]);

@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("cattle_auction_RO_g1130",[{"id":"g1130:0x92325b9995f570fd:0xa63c5e625ab35773","name":"Dallas Leilões","category":"cattle_auction","municipality":"1100205","lat":-8.7770913,"lon":-63.8578202,"source":"Google Maps","place":"Porto Velho · RO","google_category":"Casa de leilões de gado","precision":"medium"}]);

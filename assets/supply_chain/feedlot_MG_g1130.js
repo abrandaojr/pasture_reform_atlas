@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("feedlot_MG_g1130",[{"id":"g1130:0xaa9ba20e37249f:0x65fc37914c2ba0b1","name":"Confinamento bovino puro grãos inteiro","category":"feedlot","municipality":"3129608","lat":-16.8617673,"lon":-44.911879,"source":"Google Maps","place":"Ibiaí · MG","google_category":"Agricultura e pecuária","precision":"medium"}]);

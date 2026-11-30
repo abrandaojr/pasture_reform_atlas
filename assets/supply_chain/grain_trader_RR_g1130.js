@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("grain_trader_RR_g1130",[{"id":"g1130:0x8d9307fb9632fcfd:0xa2f6ce5fd648f0c6","name":"Roraima Trading","category":"grain_trader","municipality":"1400100","lat":2.8478925,"lon":-60.7061488,"source":"Google Maps","place":"Boa Vista · RR","google_category":"Empresa de importação e exportação","precision":"medium"}]);

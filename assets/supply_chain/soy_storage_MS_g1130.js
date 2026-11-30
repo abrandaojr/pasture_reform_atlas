@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("soy_storage_MS_g1130",[{"id":"g1130:0x94890fa36dd6e191:0x459d1bc1b3542e78","name":"Cooperalfa - Dourados - Silo","category":"soy_storage","municipality":"5003702","lat":-22.247525,"lon":-54.64432,"source":"Google Maps","place":"Dourados · MS","google_category":"Armazém","precision":"medium"}]);

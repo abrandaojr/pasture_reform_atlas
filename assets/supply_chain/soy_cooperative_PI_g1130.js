@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("soy_cooperative_PI_g1130",[{"id":"g1130:0x77a0528a1768c49:0x6a29cc62c208feaf","name":"Cooperativa Mel do Sertão","category":"soy_cooperative","municipality":"2210607","lat":-9.037286,"lon":-42.6899589,"source":"Google Maps","place":"São Raimundo Nonato · PI","google_category":"Cooperativa","precision":"medium"}]);

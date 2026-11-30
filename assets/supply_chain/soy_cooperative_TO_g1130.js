@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("soy_cooperative_TO_g1130",[{"id":"g1130:0x93234fd44a785afd:0x9efa7705ed6e2ed6","name":"Frísia Cooperativa Agroindustrial - Tocantins","category":"soy_cooperative","municipality":"1716109","lat":-10.1872642,"lon":-48.7746764,"source":"Google Maps","place":"Paraíso do Tocantins · TO","google_category":"Agricultura e pecuária","precision":"medium"}]);

@@ -1,0 +1,1 @@
+window.ATLAS_SUPPLY_CHUNK("feed_mill_ES_g1130",[{"id":"g1130:0xb7893316f929fb:0x393d4c52af430a5f","name":"Granvitória Alimentos Ingredientes para rações","category":"feed_mill","municipality":"3205002","lat":-20.0159125,"lon":-40.404456,"source":"Google Maps","place":"Serra · ES","google_category":"Fabricante","precision":"medium"}]);
