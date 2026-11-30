@@ -2657,21 +2657,21 @@ html:not(#_a):not(#_b):not(#_c) body:not(#_) .cx-col .cx-area [data-chip] button
 
 /* Score logo and intro animation, 30 November 2026 */
 .idx-mark-wrap{display:inline-flex;align-items:center;margin:0 2px 0 6px}
-.idx-mark{width:30px;height:24px;display:block}
+.idx-mark{width:40px;height:25px;display:block}
 .idx-intro{position:fixed;inset:0;z-index:5000;display:grid;place-items:center;background:#f5f6f0;cursor:pointer;transition:opacity .4s}
 .idx-intro.idx-out{opacity:0}
 .idx-box{display:flex;flex-direction:column;align-items:center;gap:18px;padding:24px}
-.idx-big{width:min(220px,50vw);height:auto;overflow:visible}
-.idx-big rect{opacity:0;transform:translate(var(--fx),var(--fy));animation:idxDrop .42s steps(6,end) forwards;animation-delay:var(--d)}
+.idx-big{width:min(320px,80vw);height:auto;overflow:visible}
+
 @keyframes idxDrop{0%{opacity:0;transform:translate(var(--fx),var(--fy))}20%{opacity:1}100%{opacity:1;transform:none}}
-.idx-load{width:min(220px,50vw);height:10px;border:2px solid #003a34;padding:1px;box-sizing:content-box}
+.idx-load{width:min(320px,80vw);height:10px;border:2px solid #003a34;padding:1px;box-sizing:content-box}
 .idx-load i{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,#00843e 0 8px,transparent 8px 10px);animation:idxLoad 1s steps(11,end) .9s forwards}
 @keyframes idxLoad{to{width:100%}}
 html body .idx-name{font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:15px!important;letter-spacing:.04em;color:#003a34;min-height:1.4em;margin:0!important;text-align:center;max-width:90vw!important}
 html body .idx-name::after{content:"▌";animation:idxBlink .6s steps(1) infinite;color:#00843e}
 @keyframes idxBlink{50%{opacity:0}}
 html body .idx-skip{font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:11px!important;color:#5f6b66;margin:0!important;letter-spacing:.12em;text-transform:uppercase}
-@media(max-width:700px){.idx-mark-wrap{margin-left:4px}.idx-mark{width:26px;height:21px}}
+@media(max-width:700px){.idx-mark-wrap{margin-left:4px}.idx-mark{width:34px;height:21px}}
 @media print{.idx-intro{display:none}}
 
 /* Phone supply chain flow, 30 November 2026 */
@@ -2686,3 +2686,22 @@ html:not(#_a):not(#_b):not(#_c) body:not(#_) .cx-stage .cm-side{padding:12px!imp
 .mm-method{border-top:1px solid var(--line);margin-top:8px}
 html body:not(#_) .mm-method>summary{padding:12px 0;font-size:14px!important;font-weight:600;color:#00843e;cursor:pointer}
 }
+
+/* Vector logo, 30 November 2026 */
+html body:not(#_) #brand .mvp-tag{display:none!important}
+html body:not(#_) #brand>img{display:none!important}
+html body:not(#_) .idx-mark{width:36px!important;height:36px!important;display:block}
+html body:not(#_) .idx-mark-wrap{margin:0 8px 0 0!important}
+.idx-big{width:min(200px,56vw)!important;height:auto}
+.idx-big .lg-bg{transform-origin:32px 32px;animation:lgPop .5s steps(5,end) both}
+.idx-big :is(.lg-b1,.lg-b2,.lg-b3){transform-box:fill-box;transform-origin:50% 100%;animation:lgGrow .36s steps(4,end) both}
+.idx-big .lg-b1{animation-delay:.45s}.idx-big .lg-b2{animation-delay:.6s}.idx-big .lg-b3{animation-delay:.75s}
+.idx-big .lg-ground{stroke-dasharray:44;stroke-dashoffset:44;animation:lgLine .3s steps(6,end) .35s forwards}
+.idx-big .lg-cow{animation:lgDrop .4s steps(5,end) .95s both}
+.idx-big .lg-mvp{transform-box:fill-box;transform-origin:50% 50%;animation:lgStamp .3s steps(3,end) 1.3s both}
+@keyframes lgPop{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes lgGrow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes lgLine{to{stroke-dashoffset:0}}
+@keyframes lgDrop{from{transform:translateY(-30px);opacity:0}to{transform:none;opacity:1}}
+@keyframes lgStamp{0%{transform:scale(2.2);opacity:0}100%{transform:scale(1);opacity:1}}
+html body .idx-load i{animation-delay:1.1s!important}
