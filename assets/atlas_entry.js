@@ -38,7 +38,7 @@ function illPortrait(m,ci){
  /* Each step gets its own data-driven vignette, shown inside its panel. */
  const num=v=>{const x=Number(v);return v==null||v===''||!Number.isFinite(x)?NaN:x;},h=ci('1'),r=ci('risk');
  const lo=num(m.baixo_vigor_ha)||0,me=num(m.medio_vigor_ha)||0,hi=num(m.alto_vigor_ha)||0,tot=lo+me+hi;
- const W=(inner)=>'<svg class="mx-vig" viewBox="0 0 320 110" aria-hidden="true" focusable="false"><rect width="320" height="110" fill="#fbfcfa"/><rect y="84" width="320" height="26" fill="#e3e9e5"/>'+inner+'</svg>';
+ const W=(inner)=>'<svg class="mx-vig" viewBox="0 0 320 110" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false"><rect width="320" height="110" fill="#fbfcfa"/><rect y="84" width="320" height="26" fill="#e3e9e5"/>'+inner+'</svg>';
  const cows=h.index==null?0:h.index+1;let herd='';for(let k=0;k<cows;k++){const x=14+k*60,y=k%2?50:44;herd+='<g transform="translate('+x+' '+y+')"><path d="M0 14q0-12 16-13h22q14 0 16 11l2 6q-1 5-7 5H11Q0 23 0 14z" fill="#b9c2be"/><path d="M53 12q7-4 11 1l2 8q-1 3-5 2l-7-4z" fill="#8d9893"/><path d="M8 23v14M15 24v13M40 24v13M47 23v14" stroke="#8d9893" stroke-width="4" stroke-linecap="round"/></g>';}
  let grass='';if(tot>0){const N=30,nl=Math.round(N*lo/tot),nm=Math.round(N*me/tot);for(let i=0;i<N;i++){const x=12+i*10,t=i<nl?8:i<nl+nm?18:34,col=i<nl?'#c8b48f':i<nl+nm?'#9aa59f':'#4f5b56';grass+='<path d="M'+x+' 86l-2-'+t+'M'+(x+3)+' 86l1-'+(t+4)+'M'+(x+6)+' 86l2-'+Math.max(t-3,4)+'" stroke="'+col+'" stroke-width="2.2" stroke-linecap="round"/>';}}
  const acc=num(m[D.fields.access]),len=Number.isFinite(acc)?Math.round(60+(100-Math.min(Math.max(acc,0),100))/100*150):130;

@@ -2301,3 +2301,5 @@ html body:not(#_) .aud-pick button:nth-child(-n+4){border-top:0!important}
 @media(min-width:701px) and (max-width:1560px){html body:not(#_) #brand .brand-tagline{display:none!important}html body:not(#_) #bottom-nav{gap:clamp(10px,1.1vw,22px)!important}html body:not(#_) #bottom-nav a,html body:not(#_) #bottom-nav a span{font-size:14px!important}}
 @media(min-width:701px) and (max-width:1180px){html body:not(#_) #brand>.brand-text,html body:not(#_) #brand>span{display:none!important}}
 @media(min-width:701px) and (max-width:1600px){html body:not(#_) #brand .mvp-tag{display:none!important}html body:not(#_) .atlas-header #ask-open{padding:3px!important}html body:not(#_) .atlas-header #ask-open .ask-label{display:none!important}}
+html body:not(#_) .mx-vig{height:190px!important;background:linear-gradient(#fbfcfa 76.4%,#e3e9e5 76.4%)}
+@media(max-width:860px){html body:not(#_) .mx-vig{height:140px!important}}
