@@ -2733,3 +2733,10 @@ html:not(#_a):not(#_b):not(#_c) body:not(#_) #ask-open .ask-cow{display:none!imp
 html:not(#_a):not(#_b):not(#_c) body:not(#_) #ask-open::before{content:"";width:22px;height:22px;flex:0 0 22px;background-color:currentColor;-webkit-mask:url(icons/ask.svg) center/contain no-repeat;mask:url(icons/ask.svg) center/contain no-repeat;margin:0 2px 0 6px}
 html:not(#_a):not(#_b):not(#_c) body:not(#_) .atlas-header #ask-open{min-width:40px;justify-content:center}
 .idx-mvp{opacity:0}
+
+/* Cow only in the Ask button, owner request of 30 November 2026 */
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #brand .idx-mark-wrap{display:none!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #ask-open .ask-cow{display:block!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #ask-open::before{content:none!important;display:none!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #brand .mvp-tag{display:inline-flex!important}
+@media(max-width:1600px){html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #brand .mvp-tag b{display:none!important}}
