@@ -2303,3 +2303,16 @@ html body:not(#_) .aud-pick button:nth-child(-n+4){border-top:0!important}
 @media(min-width:701px) and (max-width:1600px){html body:not(#_) #brand .mvp-tag{display:none!important}html body:not(#_) .atlas-header #ask-open{padding:3px!important}html body:not(#_) .atlas-header #ask-open .ask-label{display:none!important}}
 html body:not(#_) .mx-vig{height:190px!important;background:linear-gradient(#fbfcfa 76.4%,#e3e9e5 76.4%)}
 @media(max-width:860px){html body:not(#_) .mx-vig{height:140px!important}}
+
+/* Tab redesign, Sobre step diagrams, 30 November 2026 */
+.sx-diagram{margin:4px 0 0;padding:16px 20px;border:1px solid var(--line);border-top:1px solid var(--ink);background:var(--paper);overflow-x:auto}
+.sx-diagram svg{display:block;width:100%;min-width:680px;height:auto}
+.sx-diagram svg text{font-family:'Roboto Slab',Georgia,serif}
+.sx-diagram svg text[font-family]{font-family:'JetBrains Mono',ui-monospace,monospace}
+
+/* Fontes exact links, 30 November 2026 */
+.src-urls{list-style:none;margin:8px 0 0!important;padding:0!important}
+.src-urls li{margin:2px 0!important;padding:0!important;background:none!important}
+.src-urls a,.src-url{font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:11.5px!important;line-height:1.5;color:#00843e;word-break:break-all;text-decoration:underline;text-underline-offset:2px}
+html body:not(#_) .src-urls li{margin:0!important;padding:1px 0!important;line-height:1.4!important;min-height:0!important}
+html body:not(#_) .src-urls a{display:inline!important;min-height:0!important;padding:0!important}
