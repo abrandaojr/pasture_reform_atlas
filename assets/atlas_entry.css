@@ -2020,3 +2020,24 @@ html[lang=en] #municipal-overview .chapter-kicker::before{content:"Step " counte
 .cq-ready .cm-seg{display:none!important}
 .cq-lab{display:block;flex:1 0 100%;width:100%;text-align:center;font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:10px!important;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
 @media(max-width:800px){.cq-nav{display:flex;overflow-x:auto;scrollbar-width:none}.cq-nav button{flex:0 0 220px}}
+
+/* Tab redesign, Políticas públicas, 30 November 2026 */
+body[data-page="policy-briefs"] #summary{min-height:0!important}
+body[data-page="policy-briefs"] #summary details:has(#brief-audience){display:none}
+.aud-pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:16px 0;border:1px solid var(--line);background:var(--paper)}
+.aud-pick button{min-height:52px;padding:10px 14px;border:0!important;border-left:1px solid var(--line)!important;border-top:1px solid var(--line)!important;background:transparent;color:var(--ink);text-align:left;font-size:14px!important;line-height:1.3}
+.aud-pick button:nth-child(3n+1){border-left:0!important}
+.aud-pick button:nth-child(-n+3){border-top:0!important}
+.aud-pick button[aria-checked=true]{background:#003a34;color:#fff}
+.aud-pick button:hover:not([aria-checked=true]){background:#f3f7f4}
+.brief-path{padding:20px;border:1px solid var(--line);background:var(--paper)}
+.brief-path h3{font-size:22px!important;margin:4px 0 16px!important}
+.brief-path ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));counter-reset:none}
+.brief-path li{position:relative;margin:0;padding:0 20px 0 0;border-right:1px solid var(--line)}
+.brief-path li+li{padding-left:20px}
+.brief-path li:last-child{border-right:0}
+.brief-path li .ill-n{display:inline-grid;place-items:center;width:24px;height:24px;background:#00843e;color:#fff;font-size:12px;margin-right:8px;vertical-align:2px}
+.brief-path li b{font-size:16px}
+.brief-path li p{font-size:15px!important;line-height:1.6;margin:8px 0!important}
+.brief-path li small{display:block;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);font-family:'JetBrains Mono',ui-monospace,monospace!important;letter-spacing:.02em}
+@media(max-width:800px){.aud-pick{grid-template-columns:1fr 1fr}.aud-pick button{border-left:0!important;border-top:1px solid var(--line)!important}.brief-path ol{grid-template-columns:1fr}.brief-path li,.brief-path li+li{padding:0 0 16px;border-right:0;border-bottom:1px solid var(--line);margin-bottom:16px}}
