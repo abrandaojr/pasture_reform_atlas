@@ -1907,3 +1907,24 @@ body[data-page=Atlas] .slide-credit{position:static!important;margin-top:24px!im
 .map-hint svg{flex:0 0 24px;width:24px;height:24px;color:#fff}
 @keyframes hintIn{from{opacity:0;transform:translate(-50%,-40%)}to{opacity:1;transform:translate(-50%,-50%)}}
 @media(prefers-reduced-motion:reduce){.map-hint{animation:none}}
+
+/* Tab redesign, rigor, 30 November 2026 */
+@font-face{font-family:'JetBrains Mono';src:url(brand/jetbrains_mono_400.woff) format('woff');font-weight:100 1000;font-display:swap}
+html body:not(#_) :is(div,section,article,aside,details,summary,button,input,select,textarea,a,nav,figure,label,table,thead,tbody,tr,td,th,ol,ul,li,p,header,footer,dialog,fieldset,img,canvas,iframe,.leaflet-popup-content-wrapper,.ab-facts span,.badge,.chip,.mvp-tag,[class*=pill]){border-radius:3px!important}
+html body:not(#_) :is(.ill-n,.ill-note b,.ask-cow,.src-dot,.leaflet-marker-icon){border-radius:50%!important}
+body *,body *::before,body *::after{box-shadow:none!important;text-shadow:none!important}
+body .leaflet-popup-content-wrapper,body .map-sheet,body .leaflet-control-zoom{border:1px solid var(--line)!important}
+.atlas-header{background:color-mix(in srgb,var(--paper,#fff) 82%,transparent)!important;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)!important}
+body :is(.chapter-kicker,.profile-headline,.q3-tag,.period,.source-note,.ill-note,.lg-name small,.slide-credit,.verdict-title,.sum-topic){font-family:'JetBrains Mono',ui-monospace,monospace!important}
+body :is(.chapter-kicker,.profile-headline,.q3-tag){font-size:11px!important;letter-spacing:.14em!important;text-transform:uppercase!important;font-weight:400!important}
+body :is(.period,.source-note,.ill-note,.slide-credit){font-size:11px!important;letter-spacing:.04em}
+.topic-ic svg *,.ill-chapnav svg *{stroke-width:1.25}
+@media (prefers-reduced-motion:no-preference){
+ :is(.component-chapter,.ill-step,.summary-table tr.verdict,.ill-portrait,.reading-card,.notice){animation:rigorIn .6s cubic-bezier(.16,1,.3,1) both}
+ :is(.ill-step,.summary-table tr.verdict,.component-chapter):nth-child(2){animation-delay:70ms}
+ :is(.ill-step,.summary-table tr.verdict,.component-chapter):nth-child(3){animation-delay:140ms}
+ :is(.ill-step,.summary-table tr.verdict,.component-chapter):nth-child(4){animation-delay:210ms}
+ :is(.ill-step,.summary-table tr.verdict,.component-chapter):nth-child(n+5){animation-delay:280ms}
+}
+@keyframes rigorIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media print{*{animation:none!important}}
