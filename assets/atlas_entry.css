@@ -2812,3 +2812,11 @@ html:not(#_a):not(#_b) body:not(#_) .ov-col.ov-out{background:#003a34!important}
 html:not(#_a):not(#_b) body:not(#_) .ov{max-width:100%;overflow:hidden}
 html:not(#_a):not(#_b) body:not(#_) .ov-flow{width:100%;box-sizing:border-box}
 html:not(#_a):not(#_b) body:not(#_) .ov-col{min-width:0;overflow-wrap:anywhere}
+
+/* Overview figure schematic images, 30 November 2026 */
+.ov-art{display:block;width:100%;max-width:180px;height:auto;margin:2px 0 4px}
+.ov-mini{float:right;width:56px;height:33px;margin:0 0 0 8px}
+html body:not(#_) .ov-steps li>*{overflow:hidden}
+.ov-out .ov-art{max-width:200px}
+.ov-scale{max-width:180px!important}
+@media(max-width:900px){.ov-art{max-width:220px}}
