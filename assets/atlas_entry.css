@@ -2407,3 +2407,6 @@ body[data-page="policy-briefs"] .notice{display:none!important}
 @media(max-width:800px){.pl-grid{grid-template-columns:1fr}.pl-ev{border-right:0;border-bottom:1px solid var(--line)}.pl-head,.pl-ev,.pl-act{padding-left:16px;padding-right:16px}}
 body[data-page="policy-briefs"] #complete{display:none!important}
 html body:not(#_) .pl-aud button{flex:1 1 calc(25% - 1px)}
+
+.biofuel-layer{margin-block:16px;border-top:1px solid var(--line);padding-top:8px}.biofuel-layer summary{min-height:44px;cursor:pointer}.biofuel-layer select{display:block;width:100%;min-height:44px;margin-block:8px;background:var(--paper);color:var(--ink);font:inherit;border:1px solid var(--line);border-radius:6px;padding:8px}.biofuel-layer input{width:20px;height:20px;flex:none}.biofuel-layer .biofuel-note{font-size:14px;line-height:1.5}
+.biofuel-layer .biofuel-choice{display:flex;align-items:center;gap:8px;min-height:44px;font-size:18px}
