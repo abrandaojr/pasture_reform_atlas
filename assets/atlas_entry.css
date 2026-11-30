@@ -2521,3 +2521,13 @@ html:not(#_a):not(#_b):not(#_c) body[data-page=Atlas]:not(#_) #summary>h1{font-s
 html body:not(#_) .prec{margin:6px 0 0!important;font-size:12px!important;line-height:1.4;color:var(--ink);display:block;max-width:none!important}html body:not(#_) .prec i{display:inline-block;vertical-align:-1px;margin-right:6px}
 .prec i{width:10px;height:10px;border-radius:50%!important;display:inline-block;flex:0 0 10px}
 .prec-high i{background:#1f6b4a}.prec-medium i{background:#a78424}.prec-low i{background:#a63d40}
+
+/* Supply chain sub-sources, 30 November 2026 */
+.sc-sub-src{margin:0 0 8px 40px;padding:8px 0 4px;border-left:2px solid var(--line);padding-left:12px}
+html body:not(#_) .sc-sub-src p{font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:10px!important;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:6px 0 2px!important}
+html body:not(#_) .sc-sub-src p.sc-note{text-transform:none;letter-spacing:0;font-size:11px!important}
+.sc-sub-src ul{list-style:none;margin:0!important;padding:0}
+html body:not(#_) .sc-sub-src li{display:flex;justify-content:space-between;gap:8px;margin:0!important;padding:2px 0!important;font-size:12px!important;background:none!important}
+.sc-sub-src em{font-style:normal;color:var(--muted);font-family:'JetBrains Mono',ui-monospace,monospace!important}
+.sc-sub-src i{display:inline-block;width:8px;height:8px;border-radius:50%!important;margin-right:6px}
+.pr-high{background:#1f6b4a}.pr-medium{background:#a78424}.pr-low{background:#a63d40}
