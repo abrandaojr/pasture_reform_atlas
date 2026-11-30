@@ -2054,3 +2054,44 @@ body[data-page="sobre"] .question-index,body[data-page="sobre"] h2.main-question
 .ab-pipe small{display:block;font-size:13px;color:var(--muted);line-height:1.45;margin-top:4px}
 .ab-pipe-links{display:flex;flex-wrap:wrap;gap:8px 24px;margin:12px 0 0!important;font-size:14px}
 @media(max-width:800px){.ab-pipe ol{grid-template-columns:1fr 1fr}.ab-pipe li:nth-child(3){border-left:0}.ab-pipe li:nth-child(n+3){border-top:1px solid var(--line)}.ab-pipe li+li::before{display:none}}
+
+/* Tab redesign, Município full rebuild, 30 November 2026 */
+#municipal-overview .mx-facts{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:0!important;margin:0 0 16px!important;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);background:transparent!important}
+#municipal-overview .mx-facts .fact-tile{display:flex!important;align-items:center;gap:12px;padding:14px 16px!important;margin:0!important;border:0!important;border-left:1px solid var(--line)!important;background:transparent!important}
+#municipal-overview .mx-facts .fact-tile:first-child{border-left:0!important;padding-left:0!important}
+#municipal-overview .mx-facts .fact-tile svg{width:22px;height:22px;flex:0 0 22px;fill:none;stroke:#00843e;stroke-width:1.25}
+#municipal-overview .mx-facts strong{display:block;font-size:24px!important;line-height:1.1;font-weight:500}
+#municipal-overview .mx-facts span{display:block;font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:11px!important;letter-spacing:.06em;color:var(--muted)}
+#municipal-overview .ill-portrait{margin:0 0 40px!important;border:1px solid var(--line)!important}
+.mx-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid var(--ink);border-left:1px solid var(--line)}
+.mx-panel{position:relative;display:flex;flex-direction:column;padding:28px 32px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper);scroll-margin-top:72px}
+.mx-panel::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:var(--tone,#00843e)}
+.mx-head{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}
+.mx-num{font-size:44px!important;line-height:1;font-weight:300;color:var(--tone,#00843e)}
+.mx-kick{font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:11px!important;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.mx-q{font-size:17px!important;font-weight:300!important;line-height:1.35;margin:0 0 6px!important;color:var(--muted)}
+.mx-verdict{font-size:clamp(30px,3.4vw,44px)!important;line-height:1.05;letter-spacing:-.02em;font-weight:500;margin:0 0 12px!important;color:var(--ink);max-width:none!important}
+.mx-panel .mx-steps{display:grid!important;grid-template-columns:repeat(5,1fr);gap:4px;max-width:260px;margin:0}
+.mx-panel .mx-steps span{height:6px!important;border-radius:0!important}
+.mx-panel .mx-ends{display:flex;justify-content:space-between;max-width:260px;margin:4px 0 0;font-size:11px!important;color:var(--muted);font-family:'JetBrains Mono',ui-monospace,monospace!important}
+html body:not(#_) .mx-panel .mx-ends{position:static!important;inset:auto!important;transform:none!important;margin:6px 0 0!important}
+html body:not(#_) .mx-panel .mx-steps{position:static!important;height:auto!important}
+.mx-q{min-height:2.7em}
+html body:not(#_) #municipal-overview .mx-facts .fact-tile{border:0!important;border-left:1px solid var(--line)!important;background:transparent!important}
+html body:not(#_) #municipal-overview .mx-facts .fact-tile:first-child{border-left:0!important}
+html body:not(#_) #municipal-overview .mx-facts .fact-tile svg{background:none!important;padding:0!important;border:0!important}
+.mx-why{font-size:15px!important;line-height:1.65;color:var(--ink);margin:16px 0 18px!important;max-width:58ch!important}
+.mx-more{margin-top:auto;border-top:1px solid var(--line)}
+.mx-more>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:12px 0 0;font-size:14px!important;font-weight:500;color:#00843e}
+.mx-more>summary::-webkit-details-marker{display:none}
+.mx-more>summary::after{content:"→";transition:transform .18s}
+.mx-more[open]>summary::after{transform:rotate(90deg)}
+.mx-panel.is-open{grid-column:1/-1}
+.mx-body{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;padding-top:20px}
+html body:not(#_) .mx-side{align-self:start;position:sticky;top:80px;display:flex!important;flex-direction:column;gap:12px;grid-template-columns:none!important}
+html body:not(#_) .mx-side>*{width:auto!important;max-width:none!important;grid-column:auto!important;margin:0!important}
+html body:not(#_) .mx-side .herd-tiles{display:flex!important;flex-direction:column!important;gap:12px!important}
+html body:not(#_) .mx-side .herd-tiles>*{width:auto!important;max-width:none!important;grid-column:auto!important}
+#municipal-overview .component-guide{margin-top:32px}
+@media(max-width:860px){.mx-grid{grid-template-columns:1fr}.mx-panel{padding:22px 18px}.mx-body{grid-template-columns:1fr}.mx-side{position:static}#municipal-overview .mx-facts{grid-template-columns:1fr}#municipal-overview .mx-facts .fact-tile{border-left:0!important;border-top:1px solid var(--line)!important;padding-left:0!important}}
+@media print{.mx-more{display:block}.mx-more>summary{display:none}.mx-panel{grid-column:1/-1;break-inside:avoid}}
