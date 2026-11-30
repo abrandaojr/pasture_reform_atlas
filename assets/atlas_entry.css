@@ -2498,3 +2498,18 @@ html:not(#_a):not(#_b):not(#_c) body:not(#_) main .pl-act li::before{font-size:v
 /* Street View link, 30 November 2026 */
 .sv-link{display:inline-block;margin-top:6px;font-size:13px!important;font-weight:600;color:#00843e!important}
 .sv-coord{display:block;font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:11px!important;color:var(--muted)}
+
+.cm-biofuel-type{display:block;width:100%;min-height:44px;margin:8px 0 16px;padding:8px;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:6px}
+
+/* Supply chain overlay on the Map tab, 30 November 2026 */
+.sc-layer{margin:16px 0 0;padding:12px 0 0;border-top:1px solid var(--ink)}
+html body:not(#_) .sc-head{font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:11px!important;letter-spacing:.12em;text-transform:uppercase;margin:0 0 4px!important;color:var(--ink)}
+html body:not(#_) .sc-sub{font-size:12px!important;color:var(--muted);margin:0 0 8px!important}
+.sc-row{display:grid!important;grid-template-columns:20px 12px 1fr auto;align-items:center;gap:8px;min-height:36px;cursor:pointer;font-size:14px}
+.sc-row input{width:18px;height:18px;min-height:0;margin:0}
+.sc-row i{width:10px;height:10px;border-radius:50%!important;display:block}
+.sc-row em{font-style:normal;font-size:12px;color:var(--muted);font-family:'JetBrains Mono',ui-monospace,monospace!important}
+.sc-layer .biofuel-layer{margin:4px 0 0!important;border-top:1px solid var(--line)!important}
+@media(min-width:701px){html:not(#_a):not(#_b) body[data-page=Atlas]:not(#_) #summary>h1{background:var(--paper)!important;z-index:520!important;padding-bottom:12px!important;margin:0!important;box-shadow:0 1px 0 var(--line)!important}}
+html:not(#_a):not(#_b) body:not(#_) .map-sheet .slide-credit{font-size:11px!important;line-height:1.5!important}
+html:not(#_a):not(#_b):not(#_c) body[data-page=Atlas]:not(#_) #summary>h1{font-size:var(--t-l)!important;line-height:1.25!important}
