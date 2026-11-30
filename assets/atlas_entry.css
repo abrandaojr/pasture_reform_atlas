@@ -2041,3 +2041,16 @@ body[data-page="policy-briefs"] #summary details:has(#brief-audience){display:no
 .brief-path li p{font-size:15px!important;line-height:1.6;margin:8px 0!important}
 .brief-path li small{display:block;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);font-family:'JetBrains Mono',ui-monospace,monospace!important;letter-spacing:.02em}
 @media(max-width:800px){.aud-pick{grid-template-columns:1fr 1fr}.aud-pick button{border-left:0!important;border-top:1px solid var(--line)!important}.brief-path ol{grid-template-columns:1fr}.brief-path li,.brief-path li+li{padding:0 0 16px;border-right:0;border-bottom:1px solid var(--line);margin-bottom:16px}}
+
+/* Tab redesign, Sobre, 30 November 2026 */
+body[data-page="sobre"] .question-group>article{margin:0 0 24px}
+body[data-page="sobre"] .question-index,body[data-page="sobre"] h2.main-question{display:none!important}
+.ab-pipe ol{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);background:var(--paper)}
+.ab-pipe li{position:relative;margin:0;padding:14px 16px;border-left:1px solid var(--line)}
+.ab-pipe li:first-child{border-left:0}
+.ab-pipe li+li::before{content:"";position:absolute;left:-6px;top:20px;border:5px solid transparent;border-left:6px solid #00843e}
+.ab-pipe .ill-n{display:inline-grid;place-items:center;width:22px;height:22px;background:#00843e;color:#fff;font-size:12px;margin-bottom:8px}
+.ab-pipe b{display:block;font-size:18px}
+.ab-pipe small{display:block;font-size:13px;color:var(--muted);line-height:1.45;margin-top:4px}
+.ab-pipe-links{display:flex;flex-wrap:wrap;gap:8px 24px;margin:12px 0 0!important;font-size:14px}
+@media(max-width:800px){.ab-pipe ol{grid-template-columns:1fr 1fr}.ab-pipe li:nth-child(3){border-left:0}.ab-pipe li:nth-child(n+3){border-top:1px solid var(--line)}.ab-pipe li+li::before{display:none}}
