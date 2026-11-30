@@ -2513,3 +2513,6 @@ html body:not(#_) .sc-sub{font-size:12px!important;color:var(--muted);margin:0 0
 @media(min-width:701px){html:not(#_a):not(#_b) body[data-page=Atlas]:not(#_) #summary>h1{background:var(--paper)!important;z-index:520!important;padding-bottom:12px!important;margin:0!important;box-shadow:0 1px 0 var(--line)!important}}
 html:not(#_a):not(#_b) body:not(#_) .map-sheet .slide-credit{font-size:11px!important;line-height:1.5!important}
 html:not(#_a):not(#_b):not(#_c) body[data-page=Atlas]:not(#_) #summary>h1{font-size:var(--t-l)!important;line-height:1.25!important}
+
+/* Supply chain symbols, 30 November 2026 */
+.sc-row i,html body:not(#_) .cm-float-bot [data-chip=stage] button i,html body:not(#_) .cm-key i{width:10px!important;height:10px!important;border-radius:50%!important;box-shadow:0 0 0 1.5px #fff,0 0 0 2.5px rgba(0,0,0,.18)!important;display:inline-block}
