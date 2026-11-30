@@ -2820,3 +2820,7 @@ html body:not(#_) .ov-steps li>*{overflow:hidden}
 .ov-out .ov-art{max-width:200px}
 .ov-scale{max-width:180px!important}
 @media(max-width:900px){.ov-art{max-width:220px}}
+
+/* About without repetition, 30 November 2026: the overview figure replaces the facts strip and the data-to-results section */
+html:not(#_a):not(#_b):not(#_c):not(#_d) body[data-page=sobre]:not(#_) .sx-facts{display:none!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body[data-page=sobre]:not(#_) .sx-hero{padding-bottom:24px!important}
