@@ -2933,3 +2933,7 @@ html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_)
 }
 html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) #ep-trip{display:none!important}
 @media(max-width:900px){html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .data-chips button{height:auto!important;min-height:40px!important;white-space:normal!important;line-height:1.2!important;padding:8px 12px!important}}
+
+/* Natural line breaks, owner rule of 1 December 2026 */
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f) body:not(#_) main :is(h1,h2,.sx-frame,.episode-answer,.subquestion){max-width:none!important;text-wrap:wrap!important}
+@media(min-width:901px){html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f) body[data-page=sobre]:not(#_) main h1{padding-right:190px!important}}
