@@ -2937,3 +2937,21 @@ html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_)
 /* Natural line breaks, owner rule of 1 December 2026 */
 html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f) body:not(#_) main :is(h1,h2,.sx-frame,.episode-answer,.subquestion){max-width:none!important;text-wrap:wrap!important}
 @media(min-width:901px){html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f) body[data-page=sobre]:not(#_) main h1{padding-right:190px!important}}
+
+/* Supply chain controls in one column, 1 December 2026 */
+@media(min-width:901px){
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cx-col #reading-controls{position:static!important;display:flex!important;flex-wrap:wrap!important;gap:6px 8px;align-items:center;max-width:none!important;width:auto!important;margin:0!important;padding:14px 16px!important;border:0!important;border-bottom:1px solid var(--line)!important;background:#fff!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cx-col #reading-controls #place-label{grid-column:1/-1;font-family:'JetBrains Mono',ui-monospace,monospace!important;font-size:10px!important;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cx-col #reading-controls #place-search{height:40px!important;font-size:14px!important;min-width:0}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cx-col #reading-controls #view-controls{margin:0!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cx-col #reading-controls #print-page{height:40px!important;padding:0 10px!important;font-size:12px!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cx-col #reading-controls #place-options{grid-column:1/-1}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cx-col #reading-controls>*{flex:1 1 100%!important;width:100%!important;max-width:none!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cx-col #reading-controls #place-search{width:100%!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cx-col #reading-controls #view-controls{display:flex!important;justify-content:flex-start!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cx-col #reading-controls #print-page{width:auto!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cx-col .cm-float-bot{position:static!important;transform:none!important;inset:auto!important;width:auto!important;max-width:none!important;margin:0!important;padding:12px 16px!important;border:0!important;border-top:1px solid var(--line)!important;background:#fff!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cx-col .cm-float-bot *{justify-content:flex-start!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cx-col .cm-lines-btn{position:static!important;margin:0!important;border-top:1px solid var(--line)!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cm-side .cx-facts{border-bottom:1px solid var(--line)!important;margin:0 0 8px!important}
+}
