@@ -2979,3 +2979,7 @@ body:not([data-page=municipio]):not([data-page=Atlas]) :is(main,#summary,#summar
 body:not([data-page=municipio]):not([data-page=Atlas]) header :is(nav,#language,.ask-label,#ask-open,.nav-toggle,.menu-toggle){display:none!important}
 .print-about{display:block!important;break-before:page;page-break-before:always}.print-about .sl{width:auto!important;height:6.7in!important;padding:0 0 .5in!important}.print-about .sl footer{left:0!important;right:0!important;bottom:0!important}}
 .print-about{display:none}
+
+/* Compare PDF with every comparison, 1 December 2026 */
+.print-compare{display:none}
+@media print{body.printing-compare>*:not(.print-compare){display:none!important}body.printing-compare .print-compare{display:block!important}body.printing-compare .print-about{display:none!important}body.printing-compare{padding:0!important;margin:0!important;background:#fff!important}}
