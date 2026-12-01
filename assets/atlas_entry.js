@@ -804,3 +804,6 @@ const LM=[[T('Não há nota geral','No overall score'),T('Cada etapa responde a 
 pages.push(S(T('Limites e uso responsável','Limits and responsible use'),'<div class="lim">'+LM.map(([b,p])=>'<div><b>'+b+'</b><p>'+p+'</p></div>').join('')+'</div>'));
 pages.push(window.__aboutSlide?window.__aboutSlide('§PG§'):'');
 return window.__deckHtml(pages,T('Índice de Otimização de Pastagens','Pasture Optimization Score'));};
+
+/* Sources: short link labels, 1 December 2026 */
+(function(){if(document.body.dataset.page!=='fontes')return;const run=()=>{document.querySelectorAll('.source-card .src-urls a').forEach(a=>{if(a.dataset.short)return;try{const u=new URL(a.href),seg=u.pathname.split('/').filter(Boolean).pop()||'',q=u.search?'…':'';a.title=a.href;a.textContent=u.hostname.replace(/^www\./,'')+(seg?' · '+decodeURIComponent(seg).slice(0,28):'')+q;a.dataset.short='1';}catch(e){}});};new MutationObserver(run).observe(document.body,{childList:true,subtree:true});run();})();
