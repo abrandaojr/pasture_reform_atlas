@@ -2955,3 +2955,9 @@ html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_)
 html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cx-col .cm-lines-btn{position:static!important;margin:0!important;border-top:1px solid var(--line)!important}
 html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=cadeia]:not(#_) .cm-side .cx-facts{border-bottom:1px solid var(--line)!important;margin:0 0 8px!important}
 }
+
+/* Optional satellite background, 1 December 2026 */
+html body:not(#_) .leaflet-control.sat-toggle{display:flex;align-items:center;gap:6px;clear:both;margin-top:8px;padding:6px 10px;min-height:0;height:auto;border:1px solid var(--line,#d9ded9);border-radius:2px;background:#fff;color:#003a34;font-size:13px!important;line-height:1.2;cursor:pointer;box-shadow:none}
+html body:not(#_) .leaflet-control.sat-toggle svg{width:16px;height:16px}
+html body:not(#_) .leaflet-control.sat-toggle[aria-pressed=true]{background:#003a34;border-color:#003a34;color:#fff}
+.simple-map.sat-on .leaflet-overlay-pane{opacity:.62}
