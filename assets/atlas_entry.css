@@ -2973,3 +2973,9 @@ body:not([data-page=municipio]):not([data-page=Atlas]){background:#fff!important
 body:not([data-page=municipio]):not([data-page=Atlas]) :is(section,article,figure,table,.reading-card){break-inside:avoid}
 body:not([data-page=municipio]):not([data-page=Atlas]) *{min-height:0!important}
 body:not([data-page=municipio]):not([data-page=Atlas]) :is(main,#summary,#summary-content)>:empty{display:none!important}}
+
+/* Printed pages carry the Score logo, 1 December 2026 */
+@media print{body:not([data-page=municipio]):not([data-page=Atlas]) header{display:flex!important;position:static!important;box-shadow:none!important;border-bottom:1px solid #d9ded9!important;margin-bottom:12px}
+body:not([data-page=municipio]):not([data-page=Atlas]) header :is(nav,#language,.ask-label,#ask-open,.nav-toggle,.menu-toggle){display:none!important}
+.print-about{display:block!important;break-before:page;page-break-before:always}.print-about .sl{width:auto!important;height:6.7in!important;padding:0 0 .5in!important}.print-about .sl footer{left:0!important;right:0!important;bottom:0!important}}
+.print-about{display:none}
