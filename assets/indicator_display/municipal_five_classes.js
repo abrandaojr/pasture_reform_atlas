@@ -55,7 +55,7 @@ function rangeLabel(id,index){
  return tr('Nota ','Score ')+number((index+1)*20);
 }
 function title(id){const cfg=overrides[id];if(cfg?.title)return typeof cfg.title==='object'?(en()?cfg.title.en:cfg.title.pt):cfg.title;
- return id==='opportunity'?tr('Oportunidade de melhoria','Improvement opportunity'):id==='conditions'?tr('Condições (pontos)','Conditions (points)'):id==='risk'?tr('Pressão ambiental (pontos)','Environmental pressure (points)'):id==='1'?tr('Rebanho bovino · cinco classes de tamanho','Cattle herd · five size classes'):id==='4'?tr('Seca municipal (nota)','Municipal drought (score)'):(en()?specs(id)?.en:specs(id)?.pt)||'';
+ return id==='opportunity'?tr('Necessidade de melhoria','Improvement need'):id==='conditions'?tr('Condições (pontos)','Conditions (points)'):id==='risk'?tr('Pressão ambiental (pontos)','Environmental pressure (points)'):id==='1'?tr('Rebanho bovino · cinco classes de tamanho','Cattle herd · five size classes'):id==='4'?tr('Seca municipal (nota)','Municipal drought (score)'):(en()?specs(id)?.en:specs(id)?.pt)||'';
 }
 function unavailable(id){return id==='previsia2026'||(id==='4'&&window.ATLAS_FAO_RASTER_ACTIVE);}
 function tooltipHover(e){if(unavailable(theme()))return;const m=datum(e.target.feature?.properties?.code);if(m)tooltip(e.target,m,theme());}
