@@ -3095,3 +3095,4 @@ html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f) body[data-page=policy
 #ab-what>h2:empty{display:none}
 @media(min-width:701px) and (max-width:1400px){html body:not(#_) #brand>.brand-text,html body:not(#_) #brand>span{display:none!important}}
 .topic-loading{color:#55635f;font-style:italic;padding:12px 0}
+@media(min-width:701px){#bottom-nav{pointer-events:none}#bottom-nav a,#bottom-nav button,#bottom-nav [role=menuitem]{pointer-events:auto}}
