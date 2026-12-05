@@ -3098,3 +3098,12 @@ html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f) body[data-page=policy
 @media(min-width:701px){#bottom-nav{pointer-events:none}#bottom-nav a,#bottom-nav button,#bottom-nav [role=menuitem]{pointer-events:auto}}
 /* Owner rule of 5 December 2026: text breaks only when it runs out of room; no reading-width caps. */
 html:not(#_a):not(#_b):not(#_c) body:not(#_) :is(p,dd,li,figcaption,h1,h2,h3,h4,.mx-why,.story-lead,.sx-lead,.sx-frame,.sx-est,.ux-a,.profile-intro,.profile-headline,.chapter-story,#herd-rank,.sf-txt,.search-feedback){max-width:none!important}
+body[data-page=Atlas] .basemap-choice:has(#simple-fill){display:flex!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=Atlas]:not(#_) .simple-legend:has(.src-title){display:block!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=Atlas]:not(#_) .simple-legend:has(.src-title) p{display:flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;max-width:none!important;width:auto!important;margin:4px 0!important;grid-column:auto!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=Atlas]:not(#_) .simple-legend:has(.src-title) p>span{display:inline-block!important;flex:none!important;width:16px!important;height:16px!important;border-radius:4px!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=Atlas]:not(#_) .simple-legend:has(.src-title) p.src-title{display:block!important;margin:0 0 8px!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=Atlas]:not(#_) .simple-legend:has(.src-title) p{text-wrap:wrap!important;font-size:var(--fs-s)!important;color:var(--ink)!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=Atlas]:not(#_) .simple-legend:has(.src-title) p:last-child>span{border-radius:4px!important;width:16px!important;height:16px!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f):not(#_g):not(#_h):not(#_i) body[data-page=Atlas]:not(#_) .simple-legend:has(.src-title) p:last-child:not(.lg-head){font-size:var(--fs-s)!important;color:var(--ink)!important;margin-top:4px!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f):not(#_g):not(#_h):not(#_i) body[data-page=Atlas]:not(#_) .simple-legend:has(.src-title) p:last-child:not(.lg-head)>span[aria-hidden]{width:16px!important;height:16px!important;border-radius:4px!important}
