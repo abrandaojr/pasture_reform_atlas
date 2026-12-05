@@ -1004,7 +1004,7 @@ body[data-page=Atlas] .simple-ask{align-items:center;gap:8px;padding:4px 18px 4p
 #municipal-overview .cf-tag{display:inline-block;margin-top:4px;font-size:12px;font-weight:700;color:var(--c)}
 @media(max-width:560px){#municipal-overview .cf-grid{grid-template-columns:1fr}}
 .cq-grid:not(.cq-chain) .cq:first-child{grid-row:1/span 3}
-#municipal-overview .cf-risk{grid-template-columns:repeat(2,minmax(0,1fr))}#municipal-overview .cf-risk .cf:last-child{grid-column:1/-1}
+#municipal-overview .cf-risk{grid-template-columns:repeat(2,minmax(0,1fr))}#municipal-overview .cf-risk .cf:last-child:nth-child(odd){grid-column:1/-1}
 /* point breakdown beside the scale */
 #municipal-overview .pts{list-style:none;margin:6px 0;padding:0;display:grid;gap:5px}
 #municipal-overview .pts li{display:grid;grid-template-columns:120px 1fr 34px;gap:8px;align-items:center;margin:0;padding:0;background:none;border:0;font-size:13px}
