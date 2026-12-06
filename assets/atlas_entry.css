@@ -3107,3 +3107,21 @@ html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=Atlas]:not(#_) 
 html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) body[data-page=Atlas]:not(#_) .simple-legend:has(.src-title) p:last-child>span{border-radius:4px!important;width:16px!important;height:16px!important}
 html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f):not(#_g):not(#_h):not(#_i) body[data-page=Atlas]:not(#_) .simple-legend:has(.src-title) p:last-child:not(.lg-head){font-size:var(--fs-s)!important;color:var(--ink)!important;margin-top:4px!important}
 html:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f):not(#_g):not(#_h):not(#_i) body[data-page=Atlas]:not(#_) .simple-legend:has(.src-title) p:last-child:not(.lg-head)>span[aria-hidden]{width:16px!important;height:16px!important;border-radius:4px!important}
+
+
+/* Mobile navigation review, 6 December 2026 */
+@media screen and (max-width:700px){
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #more-tabs :is(.cq-grid,.theme-grid,.mi-grid){grid-template-columns:minmax(0,1fr)!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #more-tabs :is(.cq,.theme-card,.mi){grid-row:auto!important;grid-column:auto!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #more-tabs .more-tablist{display:flex!important;flex-direction:column!important;grid-template-columns:minmax(0,1fr)!important}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #more-tabs .more-tablist button{width:100%!important;max-width:none!important;flex:0 0 auto!important;border-left:0!important;border-top:1px solid var(--line)!important;white-space:normal}
+html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #more-tabs .more-tablist button:first-child{border-top:0!important}
+.atlas-popup .leaflet-popup-content{max-width:calc(100vw - 88px)}
+.atlas-popup a.leaflet-popup-close-button{width:44px!important;height:44px!important;top:0!important;right:0!important}
+#language button{min-height:44px;min-width:44px}
+.atlas-popup .map-card{display:flex;flex-direction:column}
+.atlas-popup .map-card>*{order:3}
+.atlas-popup .map-card>:is(.map-card-name,.map-card-question,.map-card-result){order:1}
+.atlas-popup .map-card>.map-card-link{order:2;margin:4px 0 8px;min-height:44px;display:flex;align-items:center}
+.atlas-popup .leaflet-popup-content{max-height:calc(100dvh - 420px)!important}
+}
