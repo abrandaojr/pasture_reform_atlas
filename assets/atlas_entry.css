@@ -3126,14 +3126,39 @@ html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #more-tabs .more-tablist b
 .atlas-popup .leaflet-popup-content{max-height:calc(100dvh - 420px)!important}
 }
 
-/* drought decision tree, 8 December 2026 */
-.dtree{margin:28px 0 8px}.dtree>p{max-width:72ch}
-.dt{list-style:none;margin:16px 0;padding:0;display:grid;gap:12px}
-.dt-q{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start;border:1px solid var(--line);border-radius:16px;padding:14px 16px;background:var(--paper,#fff)}
-.dt-n{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--deep,#003a33);color:#fff;font-weight:700}
-.dt-q h3{margin:2px 0 6px;font-size:17px;line-height:1.35}.dt-note{margin:0 0 8px;color:var(--muted)}
-.dt-a{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px}
-.dt-o{border-top:3px solid var(--line);padding:8px 10px;background:var(--tint,#f4f6f5);border-radius:0 0 10px 10px}
-.dt-o span{display:block;font-size:13px;color:var(--muted)}.dt-o strong{display:block;margin:2px 0}.dt-o small{display:block;color:var(--muted);line-height:1.4}
-.dt-yes{border-top-color:#a63d40}.dt-no{border-top-color:#00843e}.dt-next{border-top-color:#0088c8}
+/* decision trees, 8 December 2026: one style for the drought tree and the calculation record */
+.tr{--y:calc(4px + .75em);margin:10px 0 0;font-size:14px;line-height:1.45}
+.tr-n{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--paper,#fff)}
+.tr-n>b{display:block;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 2px;font-weight:500}
+.tr-n p,.tr-n small{margin:0}.tr-n small{display:block;color:var(--muted);margin-top:4px;font-size:12px}
+.tr-n .mi-eq{display:block;margin:4px 0 0}
+.tr-q{border:1.5px solid var(--deep,#003a33)}.tr-q>b{color:var(--deep,#003a33)}
+.tr-q>b::before{content:'';display:inline-block;width:7px;height:7px;background:var(--deep,#003a33);transform:rotate(45deg);margin-right:8px;vertical-align:1px}
+.tr-e{display:block;width:2px;height:14px;background:var(--deep,#003a33);margin-left:22px}
+.tr-br{list-style:none;margin:0 0 0 22px!important;padding:6px 0 0!important}
+.tr-br>li{position:relative;padding:4px 0 4px 24px!important;margin:0!important;background:linear-gradient(var(--deep,#003a33),var(--deep,#003a33)) 0 0/2px var(--h,0) no-repeat,linear-gradient(var(--line),var(--line)) 0 0/2px var(--g,100%) no-repeat!important}
+.tr-br>li:last-child{--g:var(--y)}.tr-br>li.path{--h:100%}.tr-br>li.on{--h:var(--y)}
+.tr-br>li::before{content:'';position:absolute;left:0;top:calc(var(--y) - 1px);width:20px;border-top:2px solid var(--line)}
+.tr-br>li.on::before,.tr-br>li.path.tr-inp::before,.tr-in>li::before{border-color:var(--deep,#003a33)}
+.tr-leaf{display:inline-block;padding:2px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:var(--paper,#fff)}
+.tr-br>li.on>.tr-leaf{background:var(--deep,#003a33);border-color:var(--deep,#003a33);color:#fff}
+.tr-in>li{--h:100%}.tr-in>li:last-child{--h:100%;--g:100%}.tr-input{color:var(--ink,#1d2b27)}
+.tr-cap{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0!important}
+.tr-lab{display:block;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;color:var(--muted);margin:0 0 3px}
+.tr-note{display:block;color:var(--muted);font-size:12px;margin:3px 0 0}
+.tr-drought .tr-br>li>.tr-n{margin-top:2px}
+.tr-leaf.dry{border-color:#a63d40;color:#a63d40}.tr-leaf.wet{border-color:#176348;color:#176348}.tr-leaf.low{border-color:#9b7415;color:#9b7415}
+.calc-memo .mi .tr{margin-top:12px}.calc-memo .mi-comb.tz{display:block}
+.dtree{margin:28px 0 8px}.dtree>p{max-width:72ch}.dtree .tr{margin:16px 0}
 .dt-refs{margin-top:8px}.dt-refs li{margin:4px 0;font-size:14px;color:var(--muted)}
+
+/* location evidence symbols, 8 December 2026: same code as the map points */
+.pr-high,.pr-medium,.pr-low,.prec i{box-sizing:border-box;width:10px!important;height:10px!important;border-radius:50%!important}
+.pr-high,.prec-high i{background:var(--c,#3c4a45)!important;border:0}
+.pr-medium,.prec-medium i{background:color-mix(in srgb,var(--c,#3c4a45) 35%,#fff)!important;border:1.5px solid var(--c,#3c4a45)}
+.pr-low,.prec-low i{background:#fff!important;border:1.5px dashed var(--c,#3c4a45)}
+
+/* decision tree rails, 8 December 2026 follow-up */
+html:not(#_a):not(#_b):not(#_c) body:not(#_) .tr ul.tr-br{display:block!important;gap:0!important;margin:0 0 0 22px!important;padding:6px 0 2px!important;list-style:none!important}
+html:not(#_a):not(#_b):not(#_c) body:not(#_) .tr ul.tr-br>li{display:block!important;margin:0!important;padding:4px 0 4px 24px!important;border:0!important;border-radius:0!important}
+.tr-drought .tr-n{max-width:720px}
