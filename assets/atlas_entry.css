@@ -3162,3 +3162,9 @@ html:not(#_a):not(#_b):not(#_c):not(#_d) body:not(#_) #more-tabs .more-tablist b
 html:not(#_a):not(#_b):not(#_c) body:not(#_) .tr ul.tr-br{display:block!important;gap:0!important;margin:0 0 0 22px!important;padding:6px 0 2px!important;list-style:none!important}
 html:not(#_a):not(#_b):not(#_c) body:not(#_) .tr ul.tr-br>li{display:block!important;margin:0!important;padding:4px 0 4px 24px!important;border:0!important;border-radius:0!important}
 .tr-drought .tr-n{max-width:720px}
+
+/* Score decision tree, 8 December 2026 */
+.tr-act{border-color:var(--lc)!important;color:var(--lc)!important;font-weight:500}
+html:not(#_a):not(#_b):not(#_c) body:not(#_) .tr ul.tr-br>li.on>.tr-act{background:var(--lc)!important;color:#fff!important}
+.tr-br>li.on>.tr-lab{color:var(--deep,#003a33);font-weight:600}
+.tr-decision .tr-n{max-width:720px}
