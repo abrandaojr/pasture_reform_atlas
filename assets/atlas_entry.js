@@ -1029,3 +1029,34 @@ document.querySelectorAll('.et li>ul').forEach(ul=>{if(!ul.querySelector(':scope
 const run=()=>{desc2();const memo=document.querySelector('.calc-memo');if(!memo)return;memo.querySelectorAll('.calc-group').forEach(group);const p=memo.querySelector(':scope>p');if(p&&!p.dataset.mt){p.dataset.mt='1';p.textContent=T('Cada resultado fica no topo da sua árvore. Abaixo dele estão os indicadores, da maior para a menor nota. Abra um indicador para ver o dado, a conta e a faixa em que o valor cai. As faixas vão da mais alta para a mais baixa, e a escura é a do município.','Each result sits at the top of its tree. Below it are the indicators, from the highest to the lowest score. Open an indicator to see the data, the calculation and the band its value falls in. Bands run from the highest to the lowest, and the dark one is this municipality’s.');}};
 addEventListener('beforeprint',()=>document.querySelectorAll('.mt details').forEach(d=>d.open=true));
 let q=0;new MutationObserver(()=>{if(!q){q=1;requestAnimationFrame(()=>{q=0;run();});}}).observe(document.documentElement,{childList:true,subtree:true});run();})();
+
+/* visual-tree-20261214 start */
+(()=>{const pt=()=>document.documentElement.lang!=='en',T=(a,b)=>pt()?a:b,
+num=t=>{const s=String(t||'').replace(/[^\d.,]/g,'');return s?parseFloat(pt()?s.replace(/\./g,'').replace(',','.'):s.replace(/,/g,'')):NaN;},
+fmt=(v,d=1)=>v.toLocaleString(pt()?'pt-BR':'en-US',{minimumFractionDigits:0,maximumFractionDigits:d}),
+el=(tag,cls,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;},
+term=(v,l,cls)=>'<span class="vt-term'+(cls?' '+cls:'')+'"><b>'+v+'</b><small>'+l+'</small></span>',X='<span class="vt-x" aria-hidden="true">×</span>',EQ='<span class="vt-x" aria-hidden="true">=</span>',
+step=(n,t,mute)=>el('span','vt-lab'+(mute?' vt-mute':''),(n?'<i>'+n+'</i>':'')+'<span>'+t+'</span>');
+const row=li=>{const cf=li.querySelector(':scope>.cf');if(!cf||cf.classList.contains('vt-row'))return null;const p=cf.querySelector('.et-pts'),s=p?num(p.textContent):NaN,tag=cf.querySelector('.cf-tag');cf.classList.add('vt-row');
+if(!Number.isFinite(s))return null;const w=Math.max(0,Math.min(100,s));p.remove();
+const box=el('div','vt-score','<b>'+fmt(s)+'</b><i role="img" aria-label="'+fmt(s)+T(' de 100',' of 100')+'"><u style="width:'+w+'%"></u></i>');if(tag){tag.classList.add('vt-cls');box.append(tag);}cf.append(box);return s;};
+const up=et=>{if(et.dataset.vt)return;et.dataset.vt='1';const pan=et.closest('.mx-panel'),id=pan?pan.id.replace('component-',''):'';if(id!=='conditions'&&id!=='risk')return;
+const tops=[...et.querySelectorAll(':scope>ul>li')],main=tops.filter(li=>!li.classList.contains('et-ctx')),ctx=tops.filter(li=>li.classList.contains('et-ctx'));
+const sc=main.map(li=>[...li.querySelectorAll(':scope>ul>li.et-leaf')].map(row));tops.forEach(li=>[...li.querySelectorAll(':scope>ul>li.et-leaf')].forEach(row));
+const rt=et.querySelector(':scope>.et-root'),verdict=rt?.querySelector('b')?.textContent||'',m=(rt?.querySelector('span')?.textContent||'').match(/([\d.,]+)\D+(200|500)\b/),tot=m?num(m[1]):NaN,max=m?+m[2]:NaN,all=sc.flat(),okAll=all.length&&all.every(Number.isFinite);
+let eq='',dir='';
+if(id==='conditions'&&main.length===2&&okAll&&sc[0].length===1&&sc[1].length){const a=sc[0][0],k=sc[1].length,mu=sc[1].reduce((x,y)=>x+y,0)/k;
+ if(Math.abs(a*2*mu/100-tot)<=0.15)eq=term(fmt(a),T('acesso a frigoríficos','slaughterhouse access'))+X+term('2',T('peso','weight'))+X+term((mu/100).toLocaleString(pt()?'pt-BR':'en-US',{minimumFractionDigits:2,maximumFractionDigits:2}),T('média das '+k+' condições ÷ 100','mean of the '+k+' conditions ÷ 100'))+EQ+term(fmt(tot),T('de '+max+' pontos','of '+max+' points'),'vt-res');
+ main[0].querySelector(':scope>.et-lab')?.replaceWith(step('1',T('Acesso a frigoríficos, que vale o dobro','Slaughterhouse access, which counts twice')));
+ main[1].querySelector(':scope>.et-lab')?.replaceWith(step('2',T('As outras '+k+' condições: a média ','The other '+k+' conditions: their mean ')+(Number.isFinite(mu)?'<b>'+fmt(mu)+'</b> ':'')+T('multiplica o acesso','multiplies the access')));
+ dir=T('Cada nota vai de 0 a 100. Quanto maior, mais favorável.','Each score runs from 0 to 100. Higher is more favorable.');}
+if(id==='risk'&&main.length===1&&okAll){const k=all.length,mu=all.reduce((x,y)=>x+y,0)/k;
+ if(Math.abs(mu*5-tot)<=0.15)eq=term(fmt(mu),T('média das '+k+' notas','mean of the '+k+' scores'))+X+term('5',T('escala','scale'))+EQ+term(fmt(tot),T('de '+max+' pontos','of '+max+' points'),'vt-res');
+ main[0].querySelector(':scope>.et-lab')?.replaceWith(step('',T('As '+k+' notas de risco do município','The municipality’s '+k+' risk scores')));
+ dir=T('Cada nota vai de 0 a 100. Quanto maior, maior o risco.','Each score runs from 0 to 100. Higher means more risk.');}
+ctx.forEach(li=>li.querySelector(':scope>.et-lab')?.replaceWith(step('',T('Contexto: ajuda a ler o resultado, sem nota','Context: helps read the result, no score'),1)));
+if(rt&&Number.isFinite(tot)){const head=el('div','vt-head','<p class="vt-verdict"><b>'+verdict+'</b><span>'+fmt(tot)+T(' de ',' of ')+max+T(' pontos',' points')+'</span></p><i class="vt-gauge" role="img" aria-label="'+fmt(tot)+T(' de ',' of ')+max+'"><u style="width:'+Math.max(0,Math.min(100,tot/max*100))+'%"></u></i>'+(eq?'<p class="vt-eq">'+eq+'</p>':'')+(dir?'<p class="vt-dir">'+dir+'</p>':''));rt.replaceWith(head);}
+et.classList.add('vt');};
+const run=()=>{if(document.body.dataset.page!=='municipio')return;document.querySelectorAll('.et:not([data-vt])').forEach(up);};
+let q=0;new MutationObserver(()=>{if(!q){q=1;requestAnimationFrame(()=>{q=0;run();});}}).observe(document.documentElement,{childList:true,subtree:true});run();})();
+/* visual-tree-20261214 end */
