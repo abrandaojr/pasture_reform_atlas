@@ -28,5 +28,4 @@ for(const invalid of [{budget:-1},{budget:null},{budget:NaN},{cost:0},{cost:Infi
 context.rows.push(row('1'));assert.throws(()=>call(),/duplicate/);context.rows.pop();
 // Exhaustion never overspends and produces a positive unallocated balance.
 context.rows=[row('1',{oportunidade:10})];const exhausted=call();assert(exhausted.hectares<=1);assert(exhausted.unallocated>0);
-const html=fs.readFileSync(__dirname+'/index.html','utf8');assert(html.includes('id="nav-simulation"'));assert(html.includes(fs.readFileSync(__dirname+'/atlas_simulation.js','utf8').trim()));assert(html.includes(fs.readFileSync(__dirname+'/atlas_language.js','utf8').trim()));
-console.log('PASS: scenario budgets, area caps, exclusions, 5/10 years, zero and missing inputs, exhaustion, sensitivity, geographic scope, immutable Atlas classifications and embedded modules.');
+console.log('PASS: scenario budgets, area caps, exclusions, 5/10 years, zero and missing inputs, exhaustion, sensitivity, geographic scope and immutable Atlas classifications.');

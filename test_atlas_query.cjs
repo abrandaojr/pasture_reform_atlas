@@ -24,7 +24,4 @@ context.data=p.rows.map(v=>Object.fromEntries(p.columns.map((k,i)=>[k,v[i]])));
 vm.runInContext(`MUNICIPIOS=data.map(r=>({codigo:r.codigo_ibge,pastureArea2025:Number(r.pasture_area_2025_ha),condicoes:r.classe_condicoes_doc,condicoesCobertura:r.condicoes_cobertura,risco:r.classe_risco_doc}));`,context);
 const result=vm.runInContext('runAtlasQuery(MUNICIPIOS,atlasQueryPreset(MUNICIPIOS))',context);
 assert(result.length>0);assert(result.every(r=>r.condicoes==='Adequadas'&&r.risco==='Verde'&&r.condicoesCobertura==='Completa'));
-const html=fs.readFileSync(__dirname+'/index.html','utf8');
-assert(html.includes('id="nav-query"'));assert(html.includes(fs.readFileSync(__dirname+'/atlas_query.js','utf8').trim()));
-for(const match of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)){if(!/type=["']application\/json/.test(match[1]))new vm.Script(match[2]);}
-console.log(`PASS: AND/OR, numeric and categorical filters, missing/zero, sort, validation, CSV, published JavaScript. Preset: ${result.length} municipalities.`);
+console.log(`PASS: AND/OR, numeric and categorical filters, missing/zero, sort, validation and CSV. Preset: ${result.length} municipalities.`);

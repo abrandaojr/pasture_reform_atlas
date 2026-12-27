@@ -34,9 +34,4 @@ vm.runInContext("ATLAS_LANGUAGE='pt-BR'",context);
 html=vm.runInContext('spiderDiagram(MUNICIPIOS[0])',context);
 assert(html.includes('89,8')&&html.includes('585.500')&&html.includes('cabeças'));
 assert(html.includes('Brasil · mediana'));
-const published=fs.readFileSync(__dirname+'/index.html','utf8');
-assert(published.includes(source.trim()),'Published HTML embeds the canonical profile implementation');
-for(const match of published.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)){
- if(!/type=["']application\/json/.test(match[1]))new vm.Script(match[2]);
-}
-console.log('PASS: original values, medians, units, real axes, zero/missing, peer comparison, PT/EN and published JavaScript.');
+console.log('PASS: original values, medians, units, real axes, zero/missing, peer comparison and PT/EN.');

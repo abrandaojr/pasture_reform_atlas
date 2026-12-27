@@ -15,3 +15,7 @@ A publicação usa arquivos estáticos na raiz da branch main e .nojekyll. index
 Revisão de 10 de novembro de 2026. Valores observados aparecem arredondados, com unidade e precisão disponível nos detalhes. Cinco segmentos indicam a intensidade da classe original: pressão muito alta preenche cinco; muito baixa, um. Segmentos não representam porcentagem de perda. A nota original fica nos detalhes. Rebanho é contexto. Distâncias são em linha reta e não comprovam fornecimento. GTAs representam cabeças declaradas em guias emitidas, com cobertura e limitações explícitas. Dados e cálculos permanecem os da edição de 9 de novembro.
 
 Verificação local realizada nas quatro páginas, em desktop e celular, com troca de município e idioma. Casos de zero, ausência, limites de classe e notas fracionárias foram verificados.
+
+## Daily Google Sheets validation
+
+The scheduled workflow keeps calculation tests separate from publication checks. `test_published_site.cjs` validates the current landing redirect, seven public page shells, detailed pages, reachable local JavaScript and matching compressed runtime bundles. The profile, query and simulation tests retain their calculation and missing-value checks. They do not require the retired single-page application to be embedded in `index.html`.
